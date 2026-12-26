@@ -1,0 +1,12 @@
+{
+ "block.bazarchino.deal_tube": "Deal Tube",
+ "block.bazarchino.deal_traveler_tube": "Deal Traveler Tube",
+ "block.bazarchino.deal_funnel": "Deal Funnel",
+ "block.bazarchino.deal_receptor": "Deal Receptor",
+ "block.bazarchino.stash": "Stash",
+ "itemGroup.bazarchino": "Bazar Chino",
+ "bazarchino.filter": "This receptor will only trade for: %s",
+ "bazarchino.cleared": "Filter cleared and goods returned",
+ "bazarchino.collected": "Collected %s items",
+ "bazarchino.jei.trades": "Bazaar Trades"
+}

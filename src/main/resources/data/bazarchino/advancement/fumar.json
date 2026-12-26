@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "predicates": {
+      "minecraft:custom_data": "{bz:\"cigar\"}"
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "bazarchino:fumar"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:dropper",
+       "predicates": {
+        "minecraft:custom_data": "{bz:\"mesa\"}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "bazarchino:mesa/puesta"
+ }
+}

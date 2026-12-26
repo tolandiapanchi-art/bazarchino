@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "C C",
+  "CTC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:copper_ingot"
+  },
+  "T": {
+   "item": "bazarchino:deal_tube"
+  }
+ },
+ "result": {
+  "id": "bazarchino:deal_funnel",
+  "count": 1
+ }
+}

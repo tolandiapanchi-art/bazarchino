@@ -1,0 +1,3 @@
+data remove entity @s Offers.Recipes[{sell:{components:{"minecraft:custom_data":{bz:"chancla"}}}}]
+data modify entity @s Offers.Recipes append value {"buy": {"id": "minecraft:emerald", "count": 5}, "sell": {"id": "minecraft:carrot_on_a_stick", "count": 1, "components": {"minecraft:item_name": "{\"text\": \"La chancla\", \"color\": \"gold\"}", "minecraft:lore": ["{\"text\": \"No falla nunca\", \"color\": \"gray\", \"italic\": false}"], "minecraft:custom_data": {"bz": "chancla"}, "minecraft:max_stack_size": 1, "minecraft:enchantments": {"levels": {"minecraft:knockback": 3}}, "minecraft:custom_model_data": 8815}}, "maxUses": 999999, "rewardExp": false}
+tag @s add bz_v3

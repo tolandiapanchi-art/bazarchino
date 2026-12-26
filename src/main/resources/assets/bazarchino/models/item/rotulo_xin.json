@@ -1,0 +1,76 @@
+{
+ "textures": {
+  "s": "bazarchino:item/rotulo_xin",
+  "particle": "bazarchino:item/rotulo_xin"
+ },
+ "elements": [
+  {
+   "from": [
+    -16,
+    4.765625,
+    8
+   ],
+   "to": [
+    32,
+    11.234375,
+    8.4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      2.15625
+     ],
+     "texture": "#s"
+    },
+    "south": {
+     "uv": [
+      0,
+      15,
+      1,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      0,
+      15,
+      1,
+      16
+     ],
+     "texture": "#s"
+    },
+    "down": {
+     "uv": [
+      0,
+      15,
+      1,
+      16
+     ],
+     "texture": "#s"
+    },
+    "east": {
+     "uv": [
+      0,
+      15,
+      1,
+      16
+     ],
+     "texture": "#s"
+    },
+    "west": {
+     "uv": [
+      0,
+      15,
+      1,
+      16
+     ],
+     "texture": "#s"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:leather_boots",
+   "components": {
+    "minecraft:item_name": "{\"text\": \"Zapatillas Abibas\", \"color\": \"gold\"}",
+    "minecraft:lore": [
+     "{\"text\": \"Corren mucho, duran poco\", \"color\": \"gray\", \"italic\": false}"
+    ],
+    "minecraft:custom_data": {
+     "bz": "abibas"
+    },
+    "minecraft:max_damage": 40,
+    "minecraft:dyed_color": {
+     "rgb": 15658734
+    },
+    "minecraft:attribute_modifiers": {
+     "modifiers": [
+      {
+       "type": "minecraft:generic.movement_speed",
+       "id": "bazarchino:movement_speed",
+       "amount": 0.25,
+       "operation": "add_multiplied_base",
+       "slot": "feet"
+      },
+      {
+       "type": "minecraft:generic.armor",
+       "id": "bazarchino:armor",
+       "amount": 1,
+       "operation": "add_value",
+       "slot": "feet"
+      }
+     ]
+    }
+   }
+  },
+  "title": "Marca original",
+  "description": "Consigue unas Abibas",
+  "frame": "task"
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:leather_boots",
+      "predicates": {
+       "minecraft:custom_data": "{bz:\"abibas\"}"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "bazarchino:logros/root"
+}

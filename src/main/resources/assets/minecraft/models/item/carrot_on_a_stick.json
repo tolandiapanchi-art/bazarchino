@@ -1,0 +1,20 @@
+{
+ "parent": "minecraft:item/handheld_rod",
+ "textures": {
+  "layer0": "minecraft:item/carrot_on_a_stick"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 8815
+   },
+   "model": "bazarchino:item/chancla"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8880
+   },
+   "model": "bazarchino:item/platillos"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "parent": "minecraft:item/template_spawn_egg",
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 8822
+   },
+   "model": "bazarchino:item/moto"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8823
+   },
+   "model": "bazarchino:item/coche"
+  }
+ ]
+}

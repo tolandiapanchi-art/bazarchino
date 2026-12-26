@@ -1,0 +1,51 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:lantern"
+  },
+  "title": "Bazar Chino",
+  "description": "Entra en un bazar",
+  "frame": "task",
+  "background": "minecraft:textures/block/bricks.png"
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structures": "bazarchino:bazar"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "b": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structures": "bazarchino:xinxin"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "a",
+   "b"
+  ]
+ ]
+}

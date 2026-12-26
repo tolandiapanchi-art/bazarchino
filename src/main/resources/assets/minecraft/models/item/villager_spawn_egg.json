@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/template_spawn_egg", "overrides": [{"predicate": {"custom_model_data": 8954}, "model": "bazarchino:item/mesa_cigar"}, {"predicate": {"custom_model_data": 8955}, "model": "bazarchino:item/packing_table"}]}

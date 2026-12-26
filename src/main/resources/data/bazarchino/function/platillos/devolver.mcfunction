@@ -1,0 +1,4 @@
+playsound minecraft:item.trident.return player @a ~ ~ ~ 1 1.4
+execute if items entity @s weapon.mainhand minecraft:paper[minecraft:custom_data~{bz:"platillo_solo"}] run return run item replace entity @s weapon.mainhand with minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Platillos","color":"gold"}',minecraft:lore=['{"text":"Clic: tocar. Agachado + clic: lanzar","color":"gray","italic":false}'],minecraft:custom_data={bz:"platillos"},minecraft:custom_model_data=8880,minecraft:max_stack_size=1]
+clear @s minecraft:paper[minecraft:custom_data~{bz:"platillo_solo"}]
+give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Platillos","color":"gold"}',minecraft:lore=['{"text":"Clic: tocar. Agachado + clic: lanzar","color":"gray","italic":false}'],minecraft:custom_data={bz:"platillos"},minecraft:custom_model_data=8880,minecraft:max_stack_size=1]

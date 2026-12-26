@@ -1,0 +1,16 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:emerald"
+  },
+  "title": "Sinpa",
+  "description": "Aguanta la persecución hasta que Chino Li se rinda",
+  "frame": "challenge"
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "bazarchino:logros/root"
+}

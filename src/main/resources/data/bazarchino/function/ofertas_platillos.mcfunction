@@ -1,0 +1,2 @@
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:emerald",count:8},sell:{id:"minecraft:carrot_on_a_stick",count:1,components:{"minecraft:item_name":'{"text":"Platillos","color":"gold"}',"minecraft:lore":['{"text":"Clic: tocar. Agachado + clic: lanzar","color":"gray","italic":false}'],"minecraft:custom_data":{bz:"platillos"},"minecraft:custom_model_data":8880,"minecraft:max_stack_size":1}},maxUses:999999,rewardExp:0b}
+tag @s add bz_v5

@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=up": {
+   "model": "bazarchino:block/deal_funnel"
+  },
+  "facing=down": {
+   "model": "bazarchino:block/deal_funnel",
+   "x": 180
+  },
+  "facing=north": {
+   "model": "bazarchino:block/deal_funnel",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "bazarchino:block/deal_funnel",
+   "x": 90,
+   "y": 180
+  },
+  "facing=east": {
+   "model": "bazarchino:block/deal_funnel",
+   "x": 90,
+   "y": 90
+  },
+  "facing=west": {
+   "model": "bazarchino:block/deal_funnel",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

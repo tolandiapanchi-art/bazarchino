@@ -1,0 +1,6 @@
+item replace block ~ ~ ~ container.0 with minecraft:gray_stained_glass_pane[minecraft:custom_name='{"text":"Pólvora abajo","italic":false}',minecraft:custom_data={bz:"relleno"}]
+item replace block ~ ~ ~ container.1 with minecraft:black_stained_glass_pane[minecraft:custom_name='{"text":"Mesa de Ciga","italic":false}',minecraft:custom_data={bz:"relleno"}]
+item replace block ~ ~ ~ container.2 with minecraft:gray_stained_glass_pane[minecraft:custom_name='{"text":"Cuero abajo","italic":false}',minecraft:custom_data={bz:"relleno"}]
+item replace block ~ ~ ~ container.6 with minecraft:gray_stained_glass_pane[minecraft:custom_name='{"text":"<- aquí arriba: pólvora","italic":false}',minecraft:custom_data={bz:"relleno"}]
+item replace block ~ ~ ~ container.7 with minecraft:black_stained_glass_pane[minecraft:custom_name='{"text":"Mesa de Ciga","italic":false}',minecraft:custom_data={bz:"relleno"}]
+item replace block ~ ~ ~ container.8 with minecraft:gray_stained_glass_pane[minecraft:custom_name='{"text":"aquí arriba: cuero ->","italic":false}',minecraft:custom_data={bz:"relleno"}]

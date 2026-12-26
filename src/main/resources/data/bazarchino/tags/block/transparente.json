@@ -1,0 +1,9 @@
+{
+ "values": [
+  "minecraft:air",
+  "minecraft:cave_air",
+  "minecraft:barrier",
+  "minecraft:glass_pane",
+  "minecraft:iron_bars"
+ ]
+}

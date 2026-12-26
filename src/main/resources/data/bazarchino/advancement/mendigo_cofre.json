@@ -1,0 +1,22 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:player_interacted_with_entity",
+   "conditions": {
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type": "minecraft:interaction",
+       "nbt": "{Tags:[\"bz_mclic\"]}"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "bazarchino:mendigo/clic_cofre"
+ }
+}

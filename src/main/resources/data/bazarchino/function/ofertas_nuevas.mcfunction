@@ -1,0 +1,5 @@
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:emerald",count:1},sell:{"id":"minecraft:paper","count":4,"components":{"minecraft:item_name":"{\"text\": \"Baggie\", \"color\": \"aqua\"}","minecraft:lore":["{\"text\": \"Bolsita para envasar al vacío\", \"color\": \"gray\", \"italic\": false}"],"minecraft:custom_data":{"bz":"baggie"},"minecraft:custom_model_data":8951}},maxUses:999999,rewardExp:0b}
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:paper",count:1,components:{"minecraft:custom_data":{"bz":"cigar"}}},sell:{id:"minecraft:iron_ingot",count:12},maxUses:999999,rewardExp:0b}
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:paper",count:1,components:{"minecraft:custom_data":{"bz":"cogollo"}}},sell:{id:"minecraft:diamond",count:1},maxUses:999999,rewardExp:0b}
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:paper",count:1,components:{"minecraft:custom_data":{"bz":"envuelto"}}},sell:{id:"minecraft:diamond",count:2},maxUses:999999,rewardExp:0b}
+tag @s add bz_v6

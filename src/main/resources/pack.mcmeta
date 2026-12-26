@@ -1,0 +1,10 @@
+{
+ "pack": {
+  "description": "Bazar Chino",
+  "pack_format": 34,
+  "supported_formats": [
+   34,
+   48
+  ]
+ }
+}

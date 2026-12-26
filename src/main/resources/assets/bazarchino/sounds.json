@@ -1,0 +1,27 @@
+{
+ "chino": {
+  "sounds": [
+   "bazarchino:chino"
+  ]
+ },
+ "enfadado": {
+  "sounds": [
+   "bazarchino:enfadado"
+  ]
+ },
+ "bong": {
+  "sounds": [
+   "bazarchino:bong"
+  ]
+ },
+ "entero": {
+  "sounds": [
+   "bazarchino:entero"
+  ]
+ },
+ "platillos": {
+  "sounds": [
+   "bazarchino:platillos"
+  ]
+ }
+}

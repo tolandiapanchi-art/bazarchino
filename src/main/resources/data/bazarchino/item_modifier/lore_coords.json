@@ -1,0 +1,44 @@
+{
+ "function": "minecraft:set_lore",
+ "entity": "this",
+ "mode": "append",
+ "lore": [
+  [
+   {
+    "text": "📍 ",
+    "italic": false,
+    "color": "yellow"
+   },
+   {
+    "score": {
+     "name": "#x",
+     "objective": "bz_wa"
+    },
+    "color": "aqua",
+    "italic": false
+   },
+   {
+    "text": " "
+   },
+   {
+    "score": {
+     "name": "#y",
+     "objective": "bz_wa"
+    },
+    "color": "aqua",
+    "italic": false
+   },
+   {
+    "text": " "
+   },
+   {
+    "score": {
+     "name": "#z",
+     "objective": "bz_wa"
+    },
+    "color": "aqua",
+    "italic": false
+   }
+  ]
+ ]
+}

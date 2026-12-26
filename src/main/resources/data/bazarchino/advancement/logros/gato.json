@@ -1,0 +1,48 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:paper",
+   "components": {
+    "minecraft:item_name": "{\"text\": \"Gato de la suerte\", \"color\": \"gold\"}",
+    "minecraft:lore": [
+     "{\"text\": \"En la mano izquierda. A veces suelta esmeraldas\", \"color\": \"gray\", \"italic\": false}"
+    ],
+    "minecraft:custom_data": {
+     "bz": "gato"
+    },
+    "minecraft:max_stack_size": 1,
+    "minecraft:attribute_modifiers": {
+     "modifiers": [
+      {
+       "type": "minecraft:generic.luck",
+       "id": "bazarchino:luck",
+       "amount": 2,
+       "operation": "add_value",
+       "slot": "offhand"
+      }
+     ]
+    },
+    "minecraft:custom_model_data": 8814
+   }
+  },
+  "title": "Miau",
+  "description": "Consigue el gato de la suerte",
+  "frame": "task"
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:paper",
+      "predicates": {
+       "minecraft:custom_data": "{bz:\"gato\"}"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "bazarchino:logros/root"
+}

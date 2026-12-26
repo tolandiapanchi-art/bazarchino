@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": "minecraft:paper",
+     "predicates": {
+      "minecraft:custom_data": "{bz:\"galleta\"}"
+     }
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "bazarchino:galleta"
+ }
+}
