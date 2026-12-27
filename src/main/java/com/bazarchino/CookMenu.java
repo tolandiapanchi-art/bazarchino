@@ -26,26 +26,9 @@ public class CookMenu extends AbstractContainerMenu {
             CookMenu.this.update();
          }
       };
-      this.addSlot(new Slot(this.in, 0, 44, 35) {
-         public boolean mayPlace(ItemStack var1) {
-            return CookItems.isBase(var1);
-         }
-      });
-      this.addSlot(new Slot(this.in, 1, 70, 35) {
-         public boolean mayPlace(ItemStack var1) {
-            return CookItems.isReagent(var1);
-         }
-      });
-      this.result = this.addSlot(new Slot(this.out, 0, 128, 35) {
-         public boolean mayPlace(ItemStack var1) {
-            return false;
-         }
-
-         public void onTake(Player var1, ItemStack var2x) {
-            CookMenu.this.consume();
-            super.onTake(var1, var2x);
-         }
-      });
+      this.addSlot(new MenuSlot(this.in, 0, 44, 35, CookItems::isBase, p -> {}));
+      this.addSlot(new MenuSlot(this.in, 1, 70, 35, CookItems::isReagent, p -> {}));
+      this.result = this.addSlot(new MenuSlot(this.out, 0, 128, 35, s -> false, p -> this.consume()));
 
       for (int var4 = 0; var4 < 3; var4++) {
          for (int var5 = 0; var5 < 9; var5++) {

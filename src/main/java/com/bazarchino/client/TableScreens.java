@@ -15,7 +15,7 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 public final class TableScreens {
    public static void init(IEventBus var0) {
       CookScreens.init(var0);
-      var0.addListener(FMLClientSetupEvent.class, e -> e.enqueueWork(() -> {
+      var0.addListener((FMLClientSetupEvent e) -> e.enqueueWork(() -> {
          MenuScreens.register(Tables.CIGAR_MENU.get(), TableScreens.TableScreen::new);
          MenuScreens.register(Tables.BAGGIE_MENU.get(), TableScreens.TableScreen::new);
       }));

@@ -29,25 +29,16 @@ public class TableMenu extends AbstractContainerMenu {
       this.kind = var3;
       this.access = var4;
 
-      for (final int var5 = 0; var5 < 2; var5++) {
-         this.addSlot(new Slot(this.in, var5, 44 + var5 * 26, 35) {
-            public boolean mayPlace(ItemStack var1) {
-               return TableMenu.this.fits(var5, var1);
-            }
-         });
+      for (int i = 0; i < 2; i++) {
+         final int slot = i;
+         this.addSlot(new MenuSlot(this.in, slot, 44 + slot * 26, 35, s -> this.fits(slot, s), p -> {}));
       }
 
-      this.result = this.addSlot(new Slot(this.out, 0, 128, 35) {
-         public boolean mayPlace(ItemStack var1) {
-            return false;
-         }
-
-         public void onTake(Player var1, ItemStack var2x) {
-            TableMenu.this.in.removeItem(0, 1);
-            TableMenu.this.in.removeItem(1, 1);
-            TableMenu.this.update();
-         }
-      });
+      this.result = this.addSlot(new MenuSlot(this.out, 0, 128, 35, s -> false, p -> {
+         this.in.removeItem(0, 1);
+         this.in.removeItem(1, 1);
+         this.update();
+      }));
 
       for (int var7 = 0; var7 < 3; var7++) {
          for (int var6 = 0; var6 < 9; var6++) {

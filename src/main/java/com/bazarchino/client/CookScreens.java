@@ -14,7 +14,7 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 
 public final class CookScreens {
    public static void init(IEventBus var0) {
-      var0.addListener(FMLClientSetupEvent.class, e -> e.enqueueWork(() -> MenuScreens.register(CookTables.MENU.get(), CookScreens.CookScreen::new)));
+      var0.addListener((FMLClientSetupEvent e) -> e.enqueueWork(() -> MenuScreens.register(CookTables.MENU.get(), CookScreens.CookScreen::new)));
    }
 
    static class CookScreen extends AbstractContainerScreen<CookMenu> {
