@@ -89,6 +89,36 @@ public class BazarTests {
       helper.succeed();
    }
 
+   @GameTest(template = "empty")
+   public static void comportamiento(GameTestHelper helper) {
+      MinecraftServer server = helper.getLevel().getServer();
+      BlockPos pos = helper.absolutePos(new BlockPos(2, 2, 2));
+      var source = server.createCommandSourceStack().withSuppressedOutput().withLevel(helper.getLevel())
+         .withPosition(net.minecraft.world.phys.Vec3.atCenterOf(pos));
+      var commands = server.getCommands();
+
+      // el mixin está activo: el Cigar no se apila
+      boolean limitado = BazarMod.datapackItems().stream().anyMatch(s -> s.hasTag() && s.getTag().contains("bz_max") && s.getMaxStackSize() == s.getTag().getInt("bz_max"));
+      helper.assertTrue(limitado, "el limite de pila no se aplica");
+
+      // el vendedor se crea con todas sus ofertas
+      commands.performPrefixedCommand(source, "function bazarchino:crear");
+      var chinos = helper.getLevel().getEntitiesOfClass(Villager.class, new net.minecraft.world.phys.AABB(pos).inflate(1.5), v -> v.getTags().contains("chino"));
+      helper.assertTrue(!chinos.isEmpty(), "no aparece el vendedor");
+      Villager chino = chinos.get(0);
+      helper.assertTrue(!chino.getOffers().isEmpty(), "vendedor sin ofertas");
+      for (MerchantOffer offer : chino.getOffers()) {
+         helper.assertTrue(!offer.getResult().isEmpty() && !offer.getBaseCostA().isEmpty(), "oferta rota");
+      }
+
+      // las macros se ejecutan de verdad
+      commands.performPrefixedCommand(source, "data merge storage bazarchino:prueba {vida:37}");
+      commands.performPrefixedCommand(source, "execute as " + chino.getUUID() + " run bzm bazarchino:poner_vida with storage bazarchino:prueba");
+      helper.assertTrue(chino.getMaxHealth() == 37.0F, "macro sin efecto: " + chino.getMaxHealth());
+      chino.discard();
+      helper.succeed();
+   }
+
    private static void connect(GameTestHelper helper, BlockPos... positions) {
       for (BlockPos pos : positions) {
          BlockPos abs = helper.absolutePos(pos);

@@ -19,6 +19,13 @@ jobs:
           set -o pipefail
           chmod +x gradlew
           ./gradlew build --stacktrace 2>&1 | tee build.log || { grep -E "error:|What went wrong|Could not" -A3 build.log | head -40 | while IFS= read -r l; do echo "::error::$l"; done; exit 1; }
+      - name: Revisar el jar
+        run: |
+          J=$(ls build/libs/*.jar)
+          echo "::notice::jar $J $(stat -c %s $J) bytes"
+          echo "::notice::refmap $(unzip -p $J bazarchino.refmap.json | tr -d ' \n' | head -c 900)"
+          echo "::notice::manifest $(unzip -p $J META-INF/MANIFEST.MF | tr '\r\n' '  ')"
+          unzip -p $J bazarchino.refmap.json | grep -q m_41741_
       - uses: actions/upload-artifact@v4
         with: { name: bazarchino-forge, path: build/libs/*.jar }
       - name: Probar en servidor
