@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_granza\"}"
+  },
+  {
+   "item": "minecraft:pink_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"p_rosa\",CustomModelData:20074,display:{Name:'{\"text\": \"Plástico Rosa\", \"color\": \"#F582B9\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

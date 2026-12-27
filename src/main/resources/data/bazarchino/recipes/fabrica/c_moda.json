@@ -1,0 +1,34 @@
+{
+ "type": "create:mechanical_crafting",
+ "pattern": [
+  "KKK",
+  "ABC",
+  "KKK"
+ ],
+ "key": {
+  "K": {
+   "item": "create:cardboard"
+  },
+  "A": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"m_zapa_rojo\"}"
+  },
+  "B": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"m_cami_azul\"}"
+  },
+  "C": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"m_bols_negro\"}"
+  }
+ },
+ "result": {
+  "item": "minecraft:paper",
+  "count": 1,
+  "nbt": "{bz:\"c_moda\",CustomModelData:20142,display:{Name:'{\"text\": \"Caja de Moda\", \"color\": \"#DC4678\", \"italic\": false}',Lore:['{\"text\": \"Pedido listo para el Importador\", \"color\": \"gray\", \"italic\": false}']}}"
+ },
+ "acceptMirrored": false
+}

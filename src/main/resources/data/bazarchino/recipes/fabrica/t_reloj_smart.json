@@ -1,0 +1,28 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cristal\"}"
+  },
+  {
+   "item": "create:cogwheel"
+  },
+  {
+   "item": "create:electron_tube"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cuero\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"t_reloj_smart\",CustomModelData:20099,display:{Name:\"{\\\"text\\\": \\\"Reloj 'Listo'\\\", \\\"color\\\": \\\"#282832\\\", \\\"italic\\\": false}\",Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:villager_spawn_egg",
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{bz:\"packing\",CustomModelData:8955,EntityTag:{id:\"minecraft:villager\",Tags:[\"bz_tabla_new\",\"bz_t_pack\"]},display:{Name:'{\"text\": \"Packing Table\", \"color\": \"gray\", \"italic\": false}',Lore:['{\"text\": \"Colócala y haz clic derecho\", \"color\": \"gray\", \"italic\": false}']}}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

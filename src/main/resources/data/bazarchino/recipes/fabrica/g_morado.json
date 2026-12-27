@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"cristal\"}"
+  },
+  {
+   "item": "minecraft:purple_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"g_morado\",bz_ilegal:\"si\",CustomModelData:20047,display:{Name:'{\"text\": \"Cristal Morado\", \"color\": \"#9650DC\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

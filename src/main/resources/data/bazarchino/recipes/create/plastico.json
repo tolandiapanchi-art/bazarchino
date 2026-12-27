@@ -1,0 +1,15 @@
+{
+ "type": "create:pressing",
+ "ingredients": [
+  {
+   "item": "minecraft:dried_kelp"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:knowledge_book",
+   "count": 1,
+   "nbt": "{bz:\"plastico\",CustomModelData:8953,bz_max:64,display:{Name:'{\"text\": \"Plástico\", \"color\": \"white\", \"italic\": false}',Lore:['{\"text\": \"Lámina de plástico\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "values": [
+  "minecraft:forest",
+  "minecraft:dark_forest",
+  "minecraft:taiga",
+  "minecraft:desert",
+  "minecraft:savanna",
+  "minecraft:plains",
+  "minecraft:swamp"
+ ]
+}

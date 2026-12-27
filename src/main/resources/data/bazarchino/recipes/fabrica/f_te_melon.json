@@ -1,0 +1,22 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "item": "minecraft:melon_slice"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "fluid": "minecraft:water",
+   "amount": 250
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"f_te_melon\",CustomModelData:20138,bz_food:{n:3,s:3.5999999999999996f,always:0b,secs:1.6f,fx:[{id:\"minecraft:jump_boost\",d:600,a:0,p:1.0f}]},display:{Name:'{\"text\": \"Té de Melón\", \"color\": \"#8CDC82\", \"italic\": false}'}}"
+  }
+ ]
+}

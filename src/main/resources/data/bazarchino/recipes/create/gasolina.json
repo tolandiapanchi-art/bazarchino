@@ -1,0 +1,25 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "item": "minecraft:coal"
+  },
+  {
+   "item": "minecraft:coal"
+  },
+  {
+   "item": "minecraft:coal"
+  },
+  {
+   "item": "minecraft:iron_nugget"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 2,
+   "nbt": "{bz:\"gasolina\",CustomModelData:8981,display:{Name:'{\"text\": \"Gasolina\", \"color\": \"red\", \"italic\": false}',Lore:['{\"text\": \"Para la Cooking Table\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

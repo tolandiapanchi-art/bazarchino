@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:bone_meal"
+  },
+  {
+   "item": "minecraft:purple_dye"
+  },
+  {
+   "item": "minecraft:glass_bottle"
+  }
+ ],
+ "result": {
+  "item": "minecraft:paper",
+  "count": 1,
+  "nbt": "{bz:\"speedgrow\",CustomModelData:8985,display:{Name:'{\"text\": \"Speed Grow\", \"color\": \"light_purple\", \"italic\": false}',Lore:['{\"text\": \"Clic derecho en una maceta plantada\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

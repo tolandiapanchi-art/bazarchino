@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"cristal\"}"
+  },
+  {
+   "item": "minecraft:black_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"g_negro\",bz_ilegal:\"si\",CustomModelData:20049,display:{Name:'{\"text\": \"Cristal Obsidiana\", \"color\": \"#3C3250\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

@@ -1,0 +1,25 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_relleno\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_tela\"}"
+  },
+  {
+   "item": "minecraft:gold_nugget"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"j_dragon\",CustomModelData:20122,display:{Name:'{\"text\": \"Dragón Chino\", \"color\": \"#D73228\", \"italic\": false}',Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

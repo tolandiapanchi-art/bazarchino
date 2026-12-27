@@ -1,0 +1,19 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "item": "minecraft:brown_mushroom"
+  },
+  {
+   "item": "minecraft:glowstone_dust"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"seta\",CustomModelData:8988,display:{Name:'{\"text\": \"Seta Mágica\", \"color\": \"#FF55FF\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

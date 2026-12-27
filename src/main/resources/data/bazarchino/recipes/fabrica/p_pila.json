@@ -1,0 +1,23 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "item": "create:iron_sheet"
+  },
+  {
+   "item": "minecraft:redstone"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_granza\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 2,
+   "nbt": "{bz:\"p_pila\",CustomModelData:20078,display:{Name:'{\"text\": \"Pila del Todo a Cien\", \"color\": \"#BEBE3C\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

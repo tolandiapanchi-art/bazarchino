@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:carrot_on_a_stick",
+   "nbt": "{bz:\"chancla\",bz_max:1,Enchantments:[{id:\"minecraft:knockback\",lvl:3s}],CustomModelData:8815,display:{Name:'{\"text\": \"La chancla\", \"color\": \"gold\", \"italic\": false}',Lore:['{\"text\": \"No falla nunca\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Respeto",
+  "description": "Consigue la chancla",
+  "frame": "task"
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:carrot_on_a_stick"
+      ],
+      "nbt": "{bz:\"chancla\"}"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "bazarchino:logros/root"
+}

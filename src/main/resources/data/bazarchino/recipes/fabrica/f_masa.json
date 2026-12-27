@@ -1,0 +1,21 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "item": "minecraft:wheat"
+  },
+  {
+   "item": "minecraft:wheat"
+  },
+  {
+   "item": "minecraft:egg"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 3,
+   "nbt": "{bz:\"f_masa\",CustomModelData:20123,display:{Name:'{\"text\": \"Masa de Bazar\", \"color\": \"#EBD7AA\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

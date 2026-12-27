@@ -1,0 +1,25 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_chip\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_granza\"}"
+  },
+  {
+   "item": "minecraft:note_block"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"t_altavoz\",CustomModelData:20091,display:{Name:'{\"text\": \"Altavoz Chillón\", \"color\": \"#28A096\", \"italic\": false}',Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

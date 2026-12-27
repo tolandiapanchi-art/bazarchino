@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"g_hielo\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"gb_hielo\",bz_ilegal:\"si\",CustomModelData:20054,display:{Name:'{\"text\": \"Cristal de Hielo Baggie\", \"color\": \"#BEEBFF\", \"italic\": false}'}}"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"seta\"}"
+  },
+  {
+   "item": "minecraft:blaze_powder"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"s_fuego\",bz_ilegal:\"si\",CustomModelData:20061,display:{Name:'{\"text\": \"Seta de Fuego\", \"color\": \"#FF6E14\", \"italic\": false}'}}"
+  }
+ ]
+}

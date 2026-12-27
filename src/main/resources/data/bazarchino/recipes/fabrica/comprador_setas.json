@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:red_mushroom"
+  },
+  {
+   "item": "minecraft:lead"
+  }
+ ],
+ "result": {
+  "item": "minecraft:villager_spawn_egg",
+  "count": 1,
+  "nbt": "{EntityTag:{id:\"minecraft:villager\",Tags:[\"bz_comprador\"],NoAI:1b,PersistenceRequired:1b,CustomName:'{\"text\": \"La Micóloga\", \"color\": \"light_purple\"}',VillagerData:{profession:\"minecraft:librarian\",level:5,type:\"minecraft:plains\"},Xp:250,Offers:{Recipes:[{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"sb_roja\",bz_ilegal:\"si\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"sb_lima\",bz_ilegal:\"si\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"sb_fuego\",bz_ilegal:\"si\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"sb_abisal\",bz_ilegal:\"si\"}},sell:{id:\"minecraft:emerald\",Count:7b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"sb_fantasma\",bz_ilegal:\"si\"}},sell:{id:\"minecraft:emerald\",Count:8b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"sb_ender\",bz_ilegal:\"si\"}},sell:{id:\"minecraft:emerald\",Count:9b},maxUses:999999,rewardExp:0b}]}},display:{Name:'{\"text\": \"La Micóloga\", \"color\": \"light_purple\", \"italic\": false}',Lore:['{\"text\": \"Colócalo: compra tu mercancía\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

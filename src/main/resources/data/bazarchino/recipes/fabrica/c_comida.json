@@ -1,0 +1,39 @@
+{
+ "type": "create:mechanical_crafting",
+ "pattern": [
+  "KKK",
+  "ABC",
+  "KKD"
+ ],
+ "key": {
+  "K": {
+   "item": "create:cardboard"
+  },
+  "A": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_ramen\"}"
+  },
+  "B": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_bao\"}"
+  },
+  "C": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_rollito\"}"
+  },
+  "D": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_te\"}"
+  }
+ },
+ "result": {
+  "item": "minecraft:paper",
+  "count": 1,
+  "nbt": "{bz:\"c_comida\",CustomModelData:20144,display:{Name:'{\"text\": \"Menú Familiar\", \"color\": \"#DC5032\", \"italic\": false}',Lore:['{\"text\": \"Pedido listo para el Importador\", \"color\": \"gray\", \"italic\": false}']}}"
+ },
+ "acceptMirrored": false
+}

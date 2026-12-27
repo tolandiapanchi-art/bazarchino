@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_tela\"}"
+  },
+  {
+   "item": "minecraft:blue_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"m_cami_azul\",CustomModelData:20106,display:{Name:'{\"text\": \"Camiseta Azul\", \"color\": \"#2D55C8\", \"italic\": false}',Lore:['{\"text\": \"Imitación de primera\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

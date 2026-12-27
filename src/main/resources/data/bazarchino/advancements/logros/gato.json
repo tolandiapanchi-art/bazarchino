@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"gato\",bz_max:1,AttributeModifiers:[{AttributeName:\"minecraft:generic.luck\",Name:\"bazarchino:luck\",Amount:2.0d,Operation:0,UUID:[I;1974497090,541217467,-1355049739,-696139713],Slot:\"offhand\"}],CustomModelData:8814,display:{Name:'{\"text\": \"Gato de la suerte\", \"color\": \"gold\", \"italic\": false}',Lore:['{\"text\": \"En la mano izquierda. A veces suelta esmeraldas\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Miau",
+  "description": "Consigue el gato de la suerte",
+  "frame": "task"
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"gato\"}"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "bazarchino:logros/root"
+}

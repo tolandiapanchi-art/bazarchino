@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"s_lima\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"sb_lima\",bz_ilegal:\"si\",CustomModelData:20060,display:{Name:'{\"text\": \"Seta Lima Baggie\", \"color\": \"#78DC32\", \"italic\": false}'}}"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_dorada\",bz_ilegal:\"si\",CustomModelData:20037,display:{Name:'{\"text\": \"Cogollo Dorada\", \"color\": \"#F0C828\", \"italic\": false}'}}"
+  },
+  "title": "Coleccionista verde",
+  "description": "Consigue las 10 variedades",
+  "frame": "challenge"
+ },
+ "parent": "bazarchino:fabrica/limon",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_limon\"}"
+     }
+    ]
+   }
+  },
+  "c1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_fresa\"}"
+     }
+    ]
+   }
+  },
+  "c2": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_mango\"}"
+     }
+    ]
+   }
+  },
+  "c3": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_manzana\"}"
+     }
+    ]
+   }
+  },
+  "c4": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_choco\"}"
+     }
+    ]
+   }
+  },
+  "c5": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_calabaza\"}"
+     }
+    ]
+   }
+  },
+  "c6": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_azul\"}"
+     }
+    ]
+   }
+  },
+  "c7": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_purpura\"}"
+     }
+    ]
+   }
+  },
+  "c8": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_nieve\"}"
+     }
+    ]
+   }
+  },
+  "c9": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"v_dorada\"}"
+     }
+    ]
+   }
+  }
+ }
+}

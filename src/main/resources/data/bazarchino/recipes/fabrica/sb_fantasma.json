@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"s_fantasma\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"sb_fantasma\",bz_ilegal:\"si\",CustomModelData:20066,display:{Name:'{\"text\": \"Seta Fantasma Baggie\", \"color\": \"#C8D2E1\", \"italic\": false}'}}"
+  }
+ ]
+}

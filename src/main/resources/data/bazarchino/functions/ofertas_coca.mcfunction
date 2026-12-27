@@ -1,0 +1,6 @@
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:emerald",Count:1b},sell:{id:"minecraft:paper",Count:2b,tag:{bz:"gasolina",CustomModelData:8981,display:{Name:'{"text": "Gasolina", "color": "red", "italic": false}',Lore:['{"text": "Para la Cooking Table", "color": "gray", "italic": false}']}}},maxUses:999999,rewardExp:false}
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:emerald",Count:3b},sell:{id:"minecraft:paper",Count:1b,tag:{bz:"speedgrow",CustomModelData:8985,display:{Name:'{"text": "Speed Grow", "color": "light_purple", "italic": false}',Lore:['{"text": "Clic derecho en una maceta plantada", "color": "gray", "italic": false}']}}},maxUses:999999,rewardExp:false}
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:paper",Count:1b,tag:{bz:"cocaine_baggie"}},sell:{id:"minecraft:emerald",Count:5b},maxUses:999999,rewardExp:false}
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:paper",Count:1b,tag:{bz:"cristal_baggie"}},sell:{id:"minecraft:emerald",Count:7b},maxUses:999999,rewardExp:false}
+data modify entity @s Offers.Recipes append value {buy:{id:"minecraft:paper",Count:1b,tag:{bz:"seta_baggie"}},sell:{id:"minecraft:emerald",Count:3b},maxUses:999999,rewardExp:false}
+tag @s add bz_v8

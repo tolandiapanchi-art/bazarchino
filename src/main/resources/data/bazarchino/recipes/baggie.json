@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SS",
+  "PP",
+  "PP"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  },
+  "P": {
+   "item": "minecraft:knowledge_book"
+  }
+ },
+ "result": {
+  "item": "minecraft:paper",
+  "count": 4,
+  "nbt": "{bz:\"baggie\",CustomModelData:8951,display:{Name:'{\"text\": \"Baggie\", \"color\": \"aqua\", \"italic\": false}',Lore:['{\"text\": \"Bolsita para envasar al vacío\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

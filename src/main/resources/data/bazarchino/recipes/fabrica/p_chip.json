@@ -1,0 +1,69 @@
+{
+ "type": "create:sequenced_assembly",
+ "ingredient": {
+  "type": "forge:partial_nbt",
+  "item": "minecraft:paper",
+  "nbt": "{bz:\"p_placa\"}"
+ },
+ "loops": 1,
+ "sequence": [
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "minecraft:paper"
+    },
+    {
+     "type": "forge:partial_nbt",
+     "item": "minecraft:paper",
+     "nbt": "{bz:\"p_hilo\"}"
+    }
+   ],
+   "results": [
+    {
+     "item": "minecraft:paper"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "minecraft:paper"
+    },
+    {
+     "item": "minecraft:redstone"
+    }
+   ],
+   "results": [
+    {
+     "item": "minecraft:paper"
+    }
+   ]
+  },
+  {
+   "type": "create:pressing",
+   "ingredients": [
+    {
+     "item": "minecraft:paper"
+    }
+   ],
+   "results": [
+    {
+     "item": "minecraft:paper"
+    }
+   ]
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"p_chip\",CustomModelData:20077,display:{Name:'{\"text\": \"Chip Genérico\", \"color\": \"#46C86E\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ],
+ "transitionalItem": {
+  "item": "minecraft:paper",
+  "nbt": "{bz:\"p_wip\",display:{Name:'{\"text\": \"Chip a medias\", \"italic\": false}'}}"
+ }
+}

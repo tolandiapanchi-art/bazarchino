@@ -1,0 +1,21 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:player_hurt_entity",
+   "conditions": {
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "nbt": "{Tags:[\"china\"]}"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "bazarchino:pegar_china"
+ }
+}

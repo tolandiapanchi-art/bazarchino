@@ -1,0 +1,17 @@
+{
+ "type": "create:sandpaper_polishing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_blanco\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"p_cristal\",CustomModelData:20079,display:{Name:'{\"text\": \"Pantalla\", \"color\": \"#96D7F0\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

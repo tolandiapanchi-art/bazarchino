@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"g_rojo\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"gb_rojo\",bz_ilegal:\"si\",CustomModelData:20042,display:{Name:'{\"text\": \"Cristal Rojo Baggie\", \"color\": \"#E63232\", \"italic\": false}'}}"
+  }
+ ]
+}

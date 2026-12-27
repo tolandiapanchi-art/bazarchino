@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "item": "minecraft:lead"
+  }
+ ],
+ "result": {
+  "item": "minecraft:villager_spawn_egg",
+  "count": 1,
+  "nbt": "{EntityTag:{id:\"minecraft:villager\",Tags:[\"bz_comprador\"],NoAI:1b,PersistenceRequired:1b,CustomName:'{\"text\": \"La Cocinera\", \"color\": \"gold\"}',VillagerData:{profession:\"minecraft:librarian\",level:5,type:\"minecraft:plains\"},Xp:250,Offers:{Recipes:[{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_ramen\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_ramen_pollo\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_ramen_ter\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_ramen_mar\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_yakisoba\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_bao\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_bao_dulce\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_bao_verde\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_rollito\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_empanadilla\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_taiyaki\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_te\"}},sell:{id:\"minecraft:emerald\",Count:2b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_te_fresa\"}},sell:{id:\"minecraft:emerald\",Count:2b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_te_melon\"}},sell:{id:\"minecraft:emerald\",Count:2b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_te_miel\"}},sell:{id:\"minecraft:emerald\",Count:2b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"f_refresco\"}},sell:{id:\"minecraft:emerald\",Count:2b},maxUses:999999,rewardExp:0b}]}},display:{Name:'{\"text\": \"La Cocinera\", \"color\": \"gold\", \"italic\": false}',Lore:['{\"text\": \"Colócalo: compra tu mercancía\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

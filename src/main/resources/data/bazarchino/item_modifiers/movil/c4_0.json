@@ -1,0 +1,70 @@
+{
+ "function": "bazarchino:set_pages",
+ "pages": [
+  {
+   "text": "",
+   "extra": [
+    {
+     "text": "",
+     "font": "bazarchino:movil",
+     "color": "white"
+    },
+    {
+     "text": "    Kevin\n\n\n",
+     "color": "dark_blue",
+     "bold": true
+    },
+    {
+     "text": "Kevin: Sin mensajes todavía\n\nOfrecer:\n",
+     "color": "black"
+    },
+    {
+     "text": "▶ Cigar\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 41"
+     }
+    },
+    {
+     "text": "▶ Envuelto\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 43"
+     }
+    },
+    {
+     "text": "▶ Cocaine\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 44"
+     }
+    },
+    {
+     "text": "▶ Cristal\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 45"
+     }
+    },
+    {
+     "text": "▶ Seta\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 46"
+     }
+    }
+   ]
+  }
+ ],
+ "mode": "append"
+}

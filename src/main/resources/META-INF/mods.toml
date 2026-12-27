@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="bazarchino"
+version="7.4.1"
+displayName="Bazar Chino"
+description="Un bazar con su vendedora ambulante, móvil y Deal Tubes."
+
+[[dependencies.bazarchino]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bazarchino]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bazarchino]]
+modId="create"
+mandatory=true
+versionRange="[6.0,)"
+ordering="AFTER"
+side="BOTH"

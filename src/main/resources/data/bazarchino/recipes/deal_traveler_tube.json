@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " S ",
+  "STS",
+  " S "
+ ],
+ "key": {
+  "S": {
+   "item": "create:shaft"
+  },
+  "T": {
+   "item": "bazarchino:deal_tube"
+  }
+ },
+ "result": {
+  "item": "bazarchino:deal_traveler_tube",
+  "count": 1
+ }
+}

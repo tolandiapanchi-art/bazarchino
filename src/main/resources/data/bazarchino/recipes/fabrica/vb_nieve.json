@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_nieve\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vb_nieve\",bz_ilegal:\"si\",CustomModelData:20034,display:{Name:'{\"text\": \"Bolsa Nieve\", \"color\": \"#D7F0F5\", \"italic\": false}'}}"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_granza\"}"
+  },
+  {
+   "item": "minecraft:blue_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"p_azul\",CustomModelData:20071,display:{Name:'{\"text\": \"Plástico Azul\", \"color\": \"#325AD7\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

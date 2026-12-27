@@ -1,0 +1,23 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"hoja_coca\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"gasolina\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"cocaine\",CustomModelData:8982,display:{Name:'{\"text\": \"Cocaine\", \"color\": \"#FFFFFF\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

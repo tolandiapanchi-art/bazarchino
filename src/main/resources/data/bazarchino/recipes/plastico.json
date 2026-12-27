@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": {
+  "item": "minecraft:dried_kelp"
+ },
+ "result": {
+  "item": "minecraft:knowledge_book",
+  "nbt": "{bz:\"plastico\",CustomModelData:8953,bz_max:64,display:{Name:'{\"text\": \"Plástico\", \"color\": \"white\", \"italic\": false}',Lore:['{\"text\": \"Lámina de plástico\", \"color\": \"gray\", \"italic\": false}']}}"
+ },
+ "experience": 0.1,
+ "cookingtime": 100
+}

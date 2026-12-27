@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:horse_spawn_egg",
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{CustomModelData:8822,EntityTag:{id:\"minecraft:horse\",Tags:[\"bz_veh\",\"bz_moto\"],Tame:1b,SaddleItem:{id:\"minecraft:saddle\",Count:1b},Silent:1b,PersistenceRequired:1b,DeathLootTable:\"bazarchino:veh/moto\",Attributes:[{Name:\"minecraft:generic.max_health\",Base:20.0d},{Name:\"minecraft:generic.movement_speed\",Base:0.45d},{Name:\"minecraft:generic.jump_strength\",Base:0.6d},{Name:\"minecraft:generic.step_height\",Base:1.1d},{Name:\"minecraft:generic.safe_fall_distance\",Base:8.0d}],ActiveEffects:[{Id:14,Duration:-1,ShowParticles:0b}]},display:{Name:'{\"text\": \"Moto\", \"color\": \"aqua\", \"italic\": false}'}}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

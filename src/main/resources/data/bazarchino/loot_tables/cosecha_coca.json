@@ -1,0 +1,28 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{bz:\"hoja_coca\",CustomModelData:8980,display:{Name:'{\"text\": \"Cocaine Leaf\", \"color\": \"green\", \"italic\": false}',Lore:['{\"text\": \"Cocínala con gasolina\", \"color\": \"gray\", \"italic\": false}']}}"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

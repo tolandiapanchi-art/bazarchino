@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cuero\"}"
+  },
+  {
+   "item": "minecraft:green_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"m_bols_verde\",CustomModelData:20112,display:{Name:'{\"text\": \"Bolso Verde\", \"color\": \"#37A046\", \"italic\": false}',Lore:['{\"text\": \"Imitación de primera\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

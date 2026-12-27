@@ -1,0 +1,25 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_fideo\"}"
+  },
+  {
+   "item": "minecraft:carrot"
+  },
+  {
+   "fluid": "minecraft:water",
+   "amount": 250
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"f_yakisoba\",CustomModelData:20129,bz_food:{n:10,s:12.0f,always:0b,secs:1.6f,fx:[{id:\"minecraft:haste\",d:600,a:0,p:1.0f}]},display:{Name:'{\"text\": \"Yakisoba\", \"color\": \"#643C28\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

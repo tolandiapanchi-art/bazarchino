@@ -1,0 +1,25 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_relleno\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_tela\"}"
+  },
+  {
+   "item": "create:andesite_alloy"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"j_robot\",CustomModelData:20120,display:{Name:'{\"text\": \"Robot de Cuerda\", \"color\": \"#A0AAB9\", \"italic\": false}',Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

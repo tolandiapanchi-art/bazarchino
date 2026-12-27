@@ -1,0 +1,1 @@
+place structure bazarchino:mansion_cartel

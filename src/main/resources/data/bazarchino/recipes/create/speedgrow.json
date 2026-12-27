@@ -1,0 +1,22 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "item": "minecraft:bone_meal"
+  },
+  {
+   "item": "minecraft:purple_dye"
+  },
+  {
+   "fluid": "minecraft:water",
+   "amount": 250
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 2,
+   "nbt": "{bz:\"speedgrow\",CustomModelData:8985,display:{Name:'{\"text\": \"Speed Grow\", \"color\": \"light_purple\", \"italic\": false}',Lore:['{\"text\": \"Clic derecho en una maceta plantada\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

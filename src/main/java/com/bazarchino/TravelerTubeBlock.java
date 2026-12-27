@@ -3,9 +3,9 @@ package com.bazarchino;
 import com.simibubi.create.content.kinetics.base.IRotate;
 import com.simibubi.create.content.kinetics.base.KineticBlock;
 import com.simibubi.create.foundation.block.IBE;
-
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.Direction.Axis;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelAccessor;
@@ -14,89 +14,92 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
+import net.minecraft.world.level.block.state.StateDefinition.Builder;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
+import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-/** Tubo con engranaje: el eje sale por AXIS y el tubo conecta por las otras cuatro caras. */
 public class TravelerTubeBlock extends KineticBlock implements IBE<TravelerTubeBlockEntity>, TubeShape {
-    public static final EnumProperty<Direction.Axis> AXIS = BlockStateProperties.AXIS;
+   public static final EnumProperty<Axis> AXIS = BlockStateProperties.AXIS;
 
-    public TravelerTubeBlock(Properties properties) {
-        super(properties);
-        BlockState state = stateDefinition.any().setValue(AXIS, Direction.Axis.Y);
-        for (Direction dir : Direction.values())
-            state = state.setValue(TubeShape.property(dir), false);
-        registerDefaultState(state);
-    }
+   public TravelerTubeBlock(Properties properties) {
+      super(properties);
+      BlockState state = (BlockState)((BlockState)this.stateDefinition.any()).setValue(AXIS, Axis.Y);
 
-    @Override
-    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(AXIS);
-        TubeShape.addProperties(builder);
-    }
+      for (Direction dir : Direction.values()) {
+         state = (BlockState)state.setValue(TubeShape.property(dir), false);
+      }
 
-    @Override
-    public BlockState getStateForPlacement(BlockPlaceContext context) {
-        Direction.Axis axis = context.getClickedFace().getAxis();
-        // si ya hay un eje o motor al lado, se alinea con él
-        for (Direction dir : Direction.values()) {
-            BlockPos other = context.getClickedPos().relative(dir);
-            BlockState state = context.getLevel().getBlockState(other);
-            if (state.getBlock() instanceof IRotate rotate
-                && rotate.hasShaftTowards(context.getLevel(), other, state, dir.getOpposite())) {
-                axis = dir.getAxis();
-                break;
-            }
-        }
-        BlockState state = defaultBlockState().setValue(AXIS, axis);
-        for (Direction dir : Direction.values())
-            state = state.setValue(TubeShape.property(dir), dir.getAxis() != axis && TubeShape.connectsTo(
-                context.getLevel().getBlockState(context.getClickedPos().relative(dir)), dir));
-        return state;
-    }
+      this.registerDefaultState(state);
+   }
 
-    @Override
-    protected BlockState updateShape(BlockState state, Direction dir, BlockState neighbor, LevelAccessor level,
-                                     BlockPos pos, BlockPos neighborPos) {
-        return state.setValue(TubeShape.property(dir),
-            dir.getAxis() != state.getValue(AXIS) && TubeShape.connectsTo(neighbor, dir));
-    }
+   protected void createBlockStateDefinition(Builder<Block, BlockState> builder) {
+      builder.add(new Property[]{AXIS});
+      TubeShape.addProperties(builder);
+   }
 
-    @Override
-    public Direction.Axis getRotationAxis(BlockState state) {
-        return state.getValue(AXIS);
-    }
+   public BlockState getStateForPlacement(BlockPlaceContext context) {
+      Axis axis = context.getClickedFace().getAxis();
 
-    @Override
-    public boolean hasShaftTowards(LevelReader level, BlockPos pos, BlockState state, Direction face) {
-        return face.getAxis() == state.getValue(AXIS);
-    }
+      for (Direction dir : Direction.values()) {
+         BlockPos other = context.getClickedPos().relative(dir);
+         BlockState state = context.getLevel().getBlockState(other);
+         if (state.getBlock() instanceof IRotate rotate && rotate.hasShaftTowards(context.getLevel(), other, state, dir.getOpposite())) {
+            axis = dir.getAxis();
+            break;
+         }
+      }
 
-    @Override
-    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        Direction.Axis a = state.getValue(AXIS);
-        VoxelShape shaft = Block.box(
-            a == Direction.Axis.X ? 0 : 6, a == Direction.Axis.Y ? 0 : 6, a == Direction.Axis.Z ? 0 : 6,
-            a == Direction.Axis.X ? 16 : 10, a == Direction.Axis.Y ? 16 : 10, a == Direction.Axis.Z ? 16 : 10);
-        return Shapes.or(TubeShape.shape(state), shaft);
-    }
+      BlockState state = (BlockState)this.defaultBlockState().setValue(AXIS, axis);
 
-    @Override
-    protected RenderShape getRenderShape(BlockState state) {
-        return RenderShape.MODEL;
-    }
+      for (Direction dirx : Direction.values()) {
+         state = (BlockState)state.setValue(
+            TubeShape.property(dirx),
+            dirx.getAxis() != axis && TubeShape.connectsTo(context.getLevel().getBlockState(context.getClickedPos().relative(dirx)), dirx)
+         );
+      }
 
-    @Override
-    public Class<TravelerTubeBlockEntity> getBlockEntityClass() {
-        return TravelerTubeBlockEntity.class;
-    }
+      return state;
+   }
 
-    @Override
-    public BlockEntityType<? extends TravelerTubeBlockEntity> getBlockEntityType() {
-        return BazarMod.TRAVELER_BE.get();
-    }
+   public BlockState updateShape(BlockState state, Direction dir, BlockState neighbor, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
+      return (BlockState)state.setValue(TubeShape.property(dir), dir.getAxis() != state.getValue(AXIS) && TubeShape.connectsTo(neighbor, dir));
+   }
+
+   public Axis getRotationAxis(BlockState state) {
+      return (Axis)state.getValue(AXIS);
+   }
+
+   public boolean hasShaftTowards(LevelReader level, BlockPos pos, BlockState state, Direction face) {
+      return face.getAxis() == state.getValue(AXIS);
+   }
+
+   public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+      Axis a = (Axis)state.getValue(AXIS);
+      VoxelShape shaft = Block.box(
+         a == Axis.X ? 0.0 : 6.0,
+         a == Axis.Y ? 0.0 : 6.0,
+         a == Axis.Z ? 0.0 : 6.0,
+         a == Axis.X ? 16.0 : 10.0,
+         a == Axis.Y ? 16.0 : 10.0,
+         a == Axis.Z ? 16.0 : 10.0
+      );
+      return Shapes.or(TubeShape.shape(state), shaft);
+   }
+
+   public RenderShape getRenderShape(BlockState state) {
+      return RenderShape.MODEL;
+   }
+
+   public Class<TravelerTubeBlockEntity> getBlockEntityClass() {
+      return TravelerTubeBlockEntity.class;
+   }
+
+   public BlockEntityType<? extends TravelerTubeBlockEntity> getBlockEntityType() {
+      return (BlockEntityType<? extends TravelerTubeBlockEntity>)BazarMod.TRAVELER_BE.get();
+   }
 }

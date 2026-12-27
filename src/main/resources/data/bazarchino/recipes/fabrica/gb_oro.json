@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"g_oro\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"gb_oro\",bz_ilegal:\"si\",CustomModelData:20052,display:{Name:'{\"text\": \"Cristal de Oro Baggie\", \"color\": \"#F5CD32\", \"italic\": false}'}}"
+  }
+ ]
+}

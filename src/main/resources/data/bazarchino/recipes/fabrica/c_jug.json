@@ -1,0 +1,39 @@
+{
+ "type": "create:mechanical_crafting",
+ "pattern": [
+  "KKK",
+  "ABC",
+  "KKD"
+ ],
+ "key": {
+  "K": {
+   "item": "create:cardboard"
+  },
+  "A": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"j_oso\"}"
+  },
+  "B": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"j_panda\"}"
+  },
+  "C": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"j_pollo\"}"
+  },
+  "D": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"j_dino\"}"
+  }
+ },
+ "result": {
+  "item": "minecraft:paper",
+  "count": 1,
+  "nbt": "{bz:\"c_jug\",CustomModelData:20143,display:{Name:'{\"text\": \"Caja de Juguetes\", \"color\": \"#F0BE32\", \"italic\": false}',Lore:['{\"text\": \"Pedido listo para el Importador\", \"color\": \"gray\", \"italic\": false}']}}"
+ },
+ "acceptMirrored": false
+}

@@ -1,0 +1,18 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_masa\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 2,
+   "nbt": "{bz:\"f_fideo\",CustomModelData:20124,display:{Name:'{\"text\": \"Fideos Crudos\", \"color\": \"#F5DC82\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ],
+ "processingTime": 100
+}

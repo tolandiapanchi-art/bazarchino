@@ -1,0 +1,27 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_chip\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_pila\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_rojo\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"t_radio\",CustomModelData:20086,display:{Name:'{\"text\": \"Radio de Bolsillo\", \"color\": \"#C83C3C\", \"italic\": false}',Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

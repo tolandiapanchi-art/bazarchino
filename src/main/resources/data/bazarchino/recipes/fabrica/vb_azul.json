@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_azul\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vb_azul\",bz_ilegal:\"si\",CustomModelData:20026,display:{Name:'{\"text\": \"Bolsa Arándano\", \"color\": \"#4664DC\", \"italic\": false}'}}"
+  }
+ ]
+}

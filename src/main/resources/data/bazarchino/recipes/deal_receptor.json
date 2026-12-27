@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IAI",
+  "ATA",
+  "IAI"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  },
+  "T": {
+   "item": "bazarchino:deal_tube"
+  }
+ },
+ "result": {
+  "item": "bazarchino:deal_receptor",
+  "count": 1
+ }
+}

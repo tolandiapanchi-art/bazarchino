@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_nieve\",bz_ilegal:\"si\"}"
+  },
+  {
+   "item": "minecraft:bamboo"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vc_nieve\",bz_ilegal:\"si\",CustomModelData:20035,display:{Name:'{\"text\": \"Cigar Nieve\", \"color\": \"#D7F0F5\", \"italic\": false}'}}"
+  }
+ ]
+}

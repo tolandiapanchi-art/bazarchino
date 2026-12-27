@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "item": "minecraft:dirt"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:disc_fragment_5",
+   "nbt": "{bz:\"bolsa\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"tierra\",CustomModelData:8962,display:{Name:'{\"text\": \"Bolsa de Tierra\", \"color\": \"light_purple\", \"italic\": false}',Lore:['{\"text\": \"Clic derecho en la maceta\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

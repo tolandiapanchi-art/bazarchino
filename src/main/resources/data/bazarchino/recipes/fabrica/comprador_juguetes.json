@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:oak_button"
+  },
+  {
+   "item": "minecraft:lead"
+  }
+ ],
+ "result": {
+  "item": "minecraft:villager_spawn_egg",
+  "count": 1,
+  "nbt": "{EntityTag:{id:\"minecraft:villager\",Tags:[\"bz_comprador\"],NoAI:1b,PersistenceRequired:1b,CustomName:'{\"text\": \"El Juguetero\", \"color\": \"yellow\"}',VillagerData:{profession:\"minecraft:librarian\",level:5,type:\"minecraft:plains\"},Xp:250,Offers:{Recipes:[{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"j_oso\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"j_panda\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"j_rana\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"j_pollo\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"j_dino\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"j_robot\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"j_muneca\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"j_dragon\"}},sell:{id:\"minecraft:emerald\",Count:4b},maxUses:999999,rewardExp:0b}]}},display:{Name:'{\"text\": \"El Juguetero\", \"color\": \"yellow\", \"italic\": false}',Lore:['{\"text\": \"Colócalo: compra tu mercancía\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

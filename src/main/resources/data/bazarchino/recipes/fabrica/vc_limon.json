@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_limon\",bz_ilegal:\"si\"}"
+  },
+  {
+   "item": "minecraft:bamboo"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vc_limon\",bz_ilegal:\"si\",CustomModelData:20003,display:{Name:'{\"text\": \"Cigar Limón\", \"color\": \"#E1E63C\", \"italic\": false}'}}"
+  }
+ ]
+}

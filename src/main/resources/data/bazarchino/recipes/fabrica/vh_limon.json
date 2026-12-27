@@ -1,0 +1,33 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_limon\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_limon\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_limon\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_limon\",bz_ilegal:\"si\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vh_limon\",bz_ilegal:\"si\",CustomModelData:20004,display:{Name:'{\"text\": \"Hachís Limón\", \"color\": \"#7B7E21\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

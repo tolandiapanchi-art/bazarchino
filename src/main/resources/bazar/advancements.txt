@@ -22,3 +22,7 @@ muerte_poli
 negro
 pegar
 poner_mesa
+chen
+civil
+don
+wu

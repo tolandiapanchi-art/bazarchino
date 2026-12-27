@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cuero\"}"
+  },
+  {
+   "item": "minecraft:yellow_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"m_bols_amarillo\",CustomModelData:20114,display:{Name:'{\"text\": \"Bolso Amarillo\", \"color\": \"#F0D232\", \"italic\": false}',Lore:['{\"text\": \"Imitación de primera\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

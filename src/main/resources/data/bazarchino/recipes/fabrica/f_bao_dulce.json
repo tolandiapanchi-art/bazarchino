@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_masa\"}"
+  },
+  {
+   "item": "minecraft:sugar"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"f_bao_dulce\",CustomModelData:20131,bz_food:{n:7,s:8.4f,always:0b,secs:1.6f,fx:[{id:\"minecraft:speed\",d:600,a:0,p:1.0f}]},display:{Name:'{\"text\": \"Bao Dulce\", \"color\": \"#F0C8D2\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

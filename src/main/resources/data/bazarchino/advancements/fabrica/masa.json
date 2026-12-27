@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_masa\",CustomModelData:20123,display:{Name:'{\"text\": \"Masa de Bazar\", \"color\": \"#EBD7AA\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Manos en la masa",
+  "description": "Haz masa",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/root",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"f_masa\"}"
+     }
+    ]
+   }
+  }
+ }
+}

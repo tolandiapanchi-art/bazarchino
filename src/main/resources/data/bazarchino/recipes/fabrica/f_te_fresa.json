@@ -1,0 +1,22 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "item": "minecraft:sweet_berries"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "fluid": "minecraft:water",
+   "amount": 250
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"f_te_fresa\",CustomModelData:20137,bz_food:{n:3,s:3.5999999999999996f,always:0b,secs:1.6f,fx:[{id:\"minecraft:regeneration\",d:600,a:0,p:1.0f}]},display:{Name:'{\"text\": \"Té de Fresa\", \"color\": \"#F08296\", \"italic\": false}'}}"
+  }
+ ]
+}

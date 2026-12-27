@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:redstone"
+  },
+  {
+   "item": "minecraft:lead"
+  }
+ ],
+ "result": {
+  "item": "minecraft:villager_spawn_egg",
+  "count": 1,
+  "nbt": "{EntityTag:{id:\"minecraft:villager\",Tags:[\"bz_comprador\"],NoAI:1b,PersistenceRequired:1b,CustomName:'{\"text\": \"Don Electrónico\", \"color\": \"blue\"}',VillagerData:{profession:\"minecraft:librarian\",level:5,type:\"minecraft:plains\"},Xp:250,Offers:{Recipes:[{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_auri\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_cargador\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_bateria\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_radio\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_consola\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_calc\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_linterna\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_mando\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_altavoz\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_camara\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_ventilador\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_alarma\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_tama\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_reloj_oro\"}},sell:{id:\"minecraft:emerald\",Count:8b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_reloj_plata\"}},sell:{id:\"minecraft:emerald\",Count:8b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_reloj_sport\"}},sell:{id:\"minecraft:emerald\",Count:8b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"t_reloj_smart\"}},sell:{id:\"minecraft:emerald\",Count:8b},maxUses:999999,rewardExp:0b}]}},display:{Name:'{\"text\": \"Don Electrónico\", \"color\": \"blue\", \"italic\": false}',Lore:['{\"text\": \"Colócalo: compra tu mercancía\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

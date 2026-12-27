@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:disc_fragment_5"
+  },
+  {
+   "item": "minecraft:dirt"
+  }
+ ],
+ "result": {
+  "item": "minecraft:paper",
+  "count": 1,
+  "nbt": "{bz:\"tierra\",CustomModelData:8962,display:{Name:'{\"text\": \"Bolsa de Tierra\", \"color\": \"light_purple\", \"italic\": false}',Lore:['{\"text\": \"Clic derecho en la maceta\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

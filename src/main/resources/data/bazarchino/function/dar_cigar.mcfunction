@@ -1,1 +1,0 @@
-give @s minecraft:paper[minecraft:item_name='{"text":"Cigar","color":"gold"}',minecraft:lore=['{"text":"Que no lo vea la policía","color":"gray","italic":false}'],minecraft:custom_data={bz:"cigar"},minecraft:custom_model_data=8821,minecraft:food={nutrition:0,saturation:0.0f,can_always_eat:true,eat_seconds:2.0f}]

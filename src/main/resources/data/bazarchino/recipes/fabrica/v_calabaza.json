@@ -1,0 +1,20 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"cogollo\"}"
+  },
+  {
+   "item": "minecraft:pumpkin"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"v_calabaza\",bz_ilegal:\"si\",CustomModelData:20021,display:{Name:'{\"text\": \"Cogollo Calabaza\", \"color\": \"#EB7814\", \"italic\": false}'}}"
+  }
+ ]
+}

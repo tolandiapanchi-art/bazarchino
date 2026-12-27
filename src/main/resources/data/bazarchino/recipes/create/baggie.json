@@ -1,0 +1,17 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:knowledge_book",
+   "nbt": "{bz:\"plastico\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"baggie\",CustomModelData:8951,display:{Name:'{\"text\": \"Baggie\", \"color\": \"aqua\", \"italic\": false}',Lore:['{\"text\": \"Bolsita para envasar al vacío\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

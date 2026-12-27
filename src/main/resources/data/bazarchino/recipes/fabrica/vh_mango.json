@@ -1,0 +1,33 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_mango\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_mango\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_mango\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_mango\",bz_ilegal:\"si\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vh_mango\",bz_ilegal:\"si\",CustomModelData:20012,display:{Name:'{\"text\": \"Hachís Mango\", \"color\": \"#8C5816\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

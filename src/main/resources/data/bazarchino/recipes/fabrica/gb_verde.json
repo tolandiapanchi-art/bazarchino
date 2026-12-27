@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"g_verde\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"gb_verde\",bz_ilegal:\"si\",CustomModelData:20044,display:{Name:'{\"text\": \"Cristal Verde Baggie\", \"color\": \"#3CD25A\", \"italic\": false}'}}"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "bazarchino:casa_chino",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 88,
+  "separation": 32,
+  "salt": 551234
+ }
+}

@@ -1,1 +1,17 @@
-{"parent": "minecraft:item/template_spawn_egg", "overrides": [{"predicate": {"custom_model_data": 8965}, "model": "bazarchino:item/maceta"}]}
+{
+ "parent": "minecraft:item/template_spawn_egg",
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 8965
+   },
+   "model": "bazarchino:item/maceta"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9102
+   },
+   "model": "bazarchino:item/robot"
+  }
+ ]
+}

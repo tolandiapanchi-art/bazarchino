@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "III",
+  "GAG"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "G": {
+   "item": "minecraft:glowstone_dust"
+  },
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  }
+ },
+ "result": {
+  "item": "minecraft:paper",
+  "count": 1,
+  "nbt": "{bz:\"lampara\",CustomModelData:8964,display:{Name:'{\"text\": \"Lámpara de Cultivo\", \"color\": \"light_purple\", \"italic\": false}',Lore:['{\"text\": \"Ponla en el soporte\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

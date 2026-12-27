@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_te\",CustomModelData:20136,bz_food:{n:3,s:3.5999999999999996f,always:0b,secs:1.6f,fx:[{id:\"minecraft:speed\",d:600,a:0,p:1.0f}]},display:{Name:'{\"text\": \"Té de Burbujas\", \"color\": \"#C8A078\", \"italic\": false}'}}"
+  },
+  "title": "Con perlas",
+  "description": "Té de burbujas",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/masa",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"f_te\"}"
+     }
+    ]
+   }
+  }
+ }
+}

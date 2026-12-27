@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " L ",
+  "III",
+  "B B"
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:lantern"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "B": {
+   "item": "minecraft:iron_bars"
+  }
+ },
+ "result": {
+  "item": "bazarchino:mesa_baggie",
+  "count": 1
+ }
+}

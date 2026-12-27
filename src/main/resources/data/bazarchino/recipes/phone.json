@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IGI",
+  "IRI",
+  "III"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "G": {
+   "item": "minecraft:glass_pane"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  }
+ },
+ "result": {
+  "item": "minecraft:written_book",
+  "count": 1,
+  "nbt": "{CustomModelData:8830,bz:\"phone\",bz_max:1,bz_glint:0b,title:\"Phone\",author:\"Phone\",pages:['\"Abriendo...\"'],HideFlags:32}"
+ }
+}

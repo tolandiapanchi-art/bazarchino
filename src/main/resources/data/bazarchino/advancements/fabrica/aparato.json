@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"t_auri\",CustomModelData:20083,display:{Name:\"{\\\"text\\\": \\\"Auriculares 'Airpox'\\\", \\\"color\\\": \\\"#EBEBF0\\\", \\\"italic\\\": false}\",Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Ingeniero",
+  "description": "Fabrica unos auriculares",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/chip",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"t_auri\"}"
+     }
+    ]
+   }
+  }
+ }
+}

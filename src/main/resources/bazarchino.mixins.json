@@ -1,0 +1,9 @@
+{
+ "required": true,
+ "minVersion": "0.8",
+ "package": "com.bazarchino.mixin",
+ "compatibilityLevel": "JAVA_17",
+ "refmap": "bazarchino.refmap.json",
+ "mixins": ["ItemStackMixin"],
+ "injectors": {"defaultRequire": 1}
+}

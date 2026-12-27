@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"cristal\"}"
+  },
+  {
+   "item": "minecraft:pink_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"g_rosa\",bz_ilegal:\"si\",CustomModelData:20045,display:{Name:'{\"text\": \"Cristal Rosa\", \"color\": \"#FA82C8\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

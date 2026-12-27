@@ -1,0 +1,3 @@
+tellraw @s {"text":"Robot: ¿Qué quieres que haga, jefe? (abre el chat y haz clic)","color":"yellow"}
+tellraw @s ["", {"text": "[Túnel recto] ", "color": "green", "clickEvent": {"action": "run_command", "value": "/trigger bz_rob set 1"}}, {"text": "[Escalera abajo] ", "color": "green", "clickEvent": {"action": "run_command", "value": "/trigger bz_rob set 2"}}, {"text": "[Vaciar zona 5x3x5] ", "color": "green", "clickEvent": {"action": "run_command", "value": "/trigger bz_rob set 3"}}]
+tellraw @s ["", {"text": "[Sígueme] ", "color": "aqua", "clickEvent": {"action": "run_command", "value": "/trigger bz_rob set 4"}}, {"text": "[Para] ", "color": "red", "clickEvent": {"action": "run_command", "value": "/trigger bz_rob set 5"}}]

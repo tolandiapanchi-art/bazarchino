@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_calabaza\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vb_calabaza\",bz_ilegal:\"si\",CustomModelData:20022,display:{Name:'{\"text\": \"Bolsa Calabaza\", \"color\": \"#EB7814\", \"italic\": false}'}}"
+  }
+ ]
+}

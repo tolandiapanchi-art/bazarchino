@@ -1,0 +1,1 @@
+give @s minecraft:paper{bz:"cigar",CustomModelData:8821,bz_food:{n:0,s:0.0f,always:1b,secs:2.0f,fx:[]},display:{Name:'{"text": "Cigar", "color": "gold", "italic": false}',Lore:['{"text":"Que no lo vea la policía","color":"gray","italic":false}']}}

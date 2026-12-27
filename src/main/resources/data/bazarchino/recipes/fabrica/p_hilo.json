@@ -1,0 +1,16 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "create:copper_sheet"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 2,
+   "nbt": "{bz:\"p_hilo\",CustomModelData:20075,display:{Name:'{\"text\": \"Bobina de Cobre\", \"color\": \"#C8733C\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ],
+ "processingTime": 100
+}

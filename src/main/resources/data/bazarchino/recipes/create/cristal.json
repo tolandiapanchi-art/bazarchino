@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "item": "minecraft:amethyst_shard"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"gasolina\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"cristal\",CustomModelData:8986,display:{Name:'{\"text\": \"Cristal Azul\", \"color\": \"#55FFFF\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

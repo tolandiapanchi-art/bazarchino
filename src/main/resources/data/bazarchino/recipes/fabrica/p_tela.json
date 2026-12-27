@@ -1,0 +1,17 @@
+{
+ "type": "create:splashing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_granza\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"p_tela\",CustomModelData:20080,display:{Name:'{\"text\": \"Tela Sintética\", \"color\": \"#AAAAB9\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

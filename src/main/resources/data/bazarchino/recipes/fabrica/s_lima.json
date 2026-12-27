@@ -1,0 +1,20 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"seta\"}"
+  },
+  {
+   "item": "minecraft:slime_ball"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"s_lima\",bz_ilegal:\"si\",CustomModelData:20059,display:{Name:'{\"text\": \"Seta Lima\", \"color\": \"#78DC32\", \"italic\": false}'}}"
+  }
+ ]
+}

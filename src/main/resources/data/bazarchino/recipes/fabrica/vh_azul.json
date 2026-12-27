@@ -1,0 +1,33 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_azul\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_azul\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_azul\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_azul\",bz_ilegal:\"si\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vh_azul\",bz_ilegal:\"si\",CustomModelData:20028,display:{Name:'{\"text\": \"Hachís Arándano\", \"color\": \"#263779\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

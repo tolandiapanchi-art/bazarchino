@@ -1,1 +1,0 @@
-summon minecraft:item_display ~ ~ ~ {Tags:["bz_veh_pas","bz_nuevo_v"],item_display:"none",teleport_duration:2,transformation:{translation:[0f,0.8f,0f],left_rotation:[0f,0f,0f,1f],scale:[1.6f,1.6f,1.6f],right_rotation:[0f,0f,0f,1f]},item:{id:"minecraft:paper",count:1,components:{"minecraft:custom_model_data":8823}}}

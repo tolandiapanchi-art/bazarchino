@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BBB",
+  "B B",
+  "B B"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:iron_bars"
+  }
+ },
+ "result": {
+  "item": "minecraft:paper",
+  "count": 1,
+  "nbt": "{bz:\"stand\",CustomModelData:8963,display:{Name:'{\"text\": \"Soporte de Luz\", \"color\": \"gray\", \"italic\": false}',Lore:['{\"text\": \"Clic derecho en la maceta\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

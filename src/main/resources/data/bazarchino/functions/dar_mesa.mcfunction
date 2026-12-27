@@ -1,0 +1,1 @@
+give @s villager_spawn_egg{bz:"mesa_cigar",CustomModelData:8954,EntityTag:{id:"minecraft:villager",Tags:["bz_tabla_new","bz_t_cigar"]},display:{Name:'{"text": "Mesa de Cigar", "color": "gold", "italic": false}',Lore:['{"text": "Colócala y haz clic derecho", "color": "gray", "italic": false}']}}

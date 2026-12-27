@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_purpura\",bz_ilegal:\"si\"}"
+  },
+  {
+   "item": "minecraft:bamboo"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vc_purpura\",bz_ilegal:\"si\",CustomModelData:20031,display:{Name:'{\"text\": \"Cigar Púrpura\", \"color\": \"#9646C8\", \"italic\": false}'}}"
+  }
+ ]
+}

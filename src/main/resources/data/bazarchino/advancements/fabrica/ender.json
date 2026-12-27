@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"s_ender\",bz_ilegal:\"si\",CustomModelData:20067,display:{Name:'{\"text\": \"Seta de Ender\", \"color\": \"#3C145A\", \"italic\": false}'}}"
+  },
+  "title": "Viaje raro",
+  "description": "Una seta de Ender",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/root",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"s_ender\"}"
+     }
+    ]
+   }
+  }
+ }
+}

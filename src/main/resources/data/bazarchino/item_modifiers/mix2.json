@@ -1,0 +1,17 @@
+[
+ {
+  "function": "minecraft:set_nbt",
+  "tag": "{bz_mix:2}"
+ },
+ {
+  "function": "minecraft:set_lore",
+  "lore": [
+   {
+    "text": "Variedad Siesta (+2 esmeraldas)",
+    "color": "light_purple",
+    "italic": false
+   }
+  ],
+  "replace": false
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"seta\"}"
+  },
+  {
+   "item": "minecraft:ink_sac"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"s_abisal\",bz_ilegal:\"si\",CustomModelData:20063,display:{Name:'{\"text\": \"Seta Abisal\", \"color\": \"#1E7896\", \"italic\": false}'}}"
+  }
+ ]
+}

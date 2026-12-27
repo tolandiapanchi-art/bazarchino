@@ -1,0 +1,22 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "item": "minecraft:glow_berries"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "fluid": "minecraft:water",
+   "amount": 250
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"f_refresco\",CustomModelData:20140,bz_food:{n:3,s:3.5999999999999996f,always:0b,secs:1.6f,fx:[{id:\"minecraft:night_vision\",d:600,a:0,p:1.0f}]},display:{Name:'{\"text\": \"Refresco Radiactivo\", \"color\": \"#82FA3C\", \"italic\": false}'}}"
+  }
+ ]
+}

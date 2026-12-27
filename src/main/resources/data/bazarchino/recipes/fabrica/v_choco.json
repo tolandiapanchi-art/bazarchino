@@ -1,0 +1,20 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"cogollo\"}"
+  },
+  {
+   "item": "minecraft:cocoa_beans"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"v_choco\",bz_ilegal:\"si\",CustomModelData:20017,display:{Name:'{\"text\": \"Cogollo Choco\", \"color\": \"#825532\", \"italic\": false}'}}"
+  }
+ ]
+}

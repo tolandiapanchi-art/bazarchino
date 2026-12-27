@@ -1,0 +1,33 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_choco\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_choco\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_choco\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_choco\",bz_ilegal:\"si\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vh_choco\",bz_ilegal:\"si\",CustomModelData:20020,display:{Name:'{\"text\": \"Hachís Choco\", \"color\": \"#472E1B\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

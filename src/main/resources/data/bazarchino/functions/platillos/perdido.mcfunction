@@ -1,0 +1,5 @@
+execute if entity @a[tag=bz_dueno] run tag @s add bz_fin
+execute if entity @s[tag=bz_fin] run function bazarchino:platillos/recoger
+execute unless entity @a[tag=bz_dueno] run summon minecraft:item ~ ~ ~ {Item:{id:"minecraft:carrot_on_a_stick",Count:1b,tag:{bz:"platillos",CustomModelData:8880,bz_max:1,display:{Name:'{"text": "Platillos", "color": "gold", "italic": false}',Lore:['{"text":"Clic: tocar. Agachado + clic: lanzar","color":"gray","italic":false}']}}}}
+kill @s
+tag @a remove bz_dueno

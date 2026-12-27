@@ -1,7 +1,5 @@
 package com.bazarchino;
 
-import com.mojang.serialization.MapCodec;
-
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -15,66 +13,64 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityTicker;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
+import net.minecraft.world.level.block.state.StateDefinition.Builder;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class TubeBlock extends Block implements EntityBlock, TubeShape {
-    public TubeBlock(Properties properties) {
-        super(properties);
-        BlockState state = stateDefinition.any();
-        for (Direction dir : Direction.values())
-            state = state.setValue(TubeShape.property(dir), false);
-        registerDefaultState(state);
-    }
+   public TubeBlock(Properties properties) {
+      super(properties);
+      BlockState state = (BlockState)this.stateDefinition.any();
 
-    @Override
-    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        TubeShape.addProperties(builder);
-    }
+      for (Direction dir : Direction.values()) {
+         state = (BlockState)state.setValue(TubeShape.property(dir), false);
+      }
 
-    @Override
-    public BlockState getStateForPlacement(BlockPlaceContext context) {
-        BlockState state = defaultBlockState();
-        for (Direction dir : Direction.values())
-            state = state.setValue(TubeShape.property(dir), TubeShape.connectsTo(
-                context.getLevel().getBlockState(context.getClickedPos().relative(dir)), dir));
-        return state;
-    }
+      this.registerDefaultState(state);
+   }
 
-    @Override
-    protected BlockState updateShape(BlockState state, Direction dir, BlockState neighbor, LevelAccessor level,
-                                     BlockPos pos, BlockPos neighborPos) {
-        return state.setValue(TubeShape.property(dir), TubeShape.connectsTo(neighbor, dir));
-    }
+   protected void createBlockStateDefinition(Builder<Block, BlockState> builder) {
+      TubeShape.addProperties(builder);
+   }
 
-    @Override
-    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return TubeShape.shape(state);
-    }
+   public BlockState getStateForPlacement(BlockPlaceContext context) {
+      BlockState state = this.defaultBlockState();
 
-    @Override
-    protected RenderShape getRenderShape(BlockState state) {
-        return RenderShape.MODEL;
-    }
+      for (Direction dir : Direction.values()) {
+         state = (BlockState)state.setValue(
+            TubeShape.property(dir), TubeShape.connectsTo(context.getLevel().getBlockState(context.getClickedPos().relative(dir)), dir)
+         );
+      }
 
-    @Override
-    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean moving) {
-        if (!state.is(newState.getBlock()) && level.getBlockEntity(pos) instanceof TubeBlockEntity be)
-            be.contents().drop(level, pos);
-        super.onRemove(state, level, pos, newState, moving);
-    }
+      return state;
+   }
 
-    @Override
-    public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
-        return new TubeBlockEntity(pos, state);
-    }
+   public BlockState updateShape(BlockState state, Direction dir, BlockState neighbor, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
+      return (BlockState)state.setValue(TubeShape.property(dir), TubeShape.connectsTo(neighbor, dir));
+   }
 
-    @Override
-    @SuppressWarnings("unchecked")
-    public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
-        if (type != BazarMod.TUBE_BE.get())
-            return null;
-        return (l, p, s, be) -> ((TubeBlockEntity) be).tick();
-    }
+   public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+      return TubeShape.shape(state);
+   }
+
+   public RenderShape getRenderShape(BlockState state) {
+      return RenderShape.MODEL;
+   }
+
+   public void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean moving) {
+      if (!state.is(newState.getBlock()) && level.getBlockEntity(pos) instanceof TubeBlockEntity be) {
+         be.contents().drop(level, pos);
+      }
+
+      super.onRemove(state, level, pos, newState, moving);
+   }
+
+   public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
+      return new TubeBlockEntity(pos, state);
+   }
+
+   public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
+      return type != BazarMod.TUBE_BE.get() ? null : (l, p, s, be) -> ((TubeBlockEntity)be).tick();
+   }
 }

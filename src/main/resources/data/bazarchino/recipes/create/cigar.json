@@ -1,0 +1,18 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "item": "minecraft:gunpowder"
+  },
+  {
+   "item": "minecraft:leather"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"cigar\",CustomModelData:8821,display:{Name:'{\"text\": \"Cigar\", \"color\": \"#FFAA00\", \"italic\": false}'}}"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "function": "bazarchino:set_pages",
+ "pages": [
+  {
+   "text": "",
+   "extra": [
+    {
+     "text": "",
+     "font": "bazarchino:movil",
+     "color": "white"
+    },
+    {
+     "text": "    Paco\n\n\n",
+     "color": "dark_blue",
+     "bold": true
+    },
+    {
+     "text": "Paco: No, hoy paso.\n\nOfrecer:\n",
+     "color": "black"
+    },
+    {
+     "text": "▶ Cigar\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 11"
+     }
+    },
+    {
+     "text": "▶ Envuelto\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 13"
+     }
+    },
+    {
+     "text": "▶ Cocaine\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 14"
+     }
+    },
+    {
+     "text": "▶ Cristal\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 15"
+     }
+    },
+    {
+     "text": "▶ Seta\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 16"
+     }
+    }
+   ]
+  }
+ ],
+ "mode": "append"
+}

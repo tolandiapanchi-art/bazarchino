@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:coal"
+  },
+  {
+   "item": "minecraft:coal"
+  },
+  {
+   "item": "minecraft:coal"
+  },
+  {
+   "item": "minecraft:iron_ingot"
+  }
+ ],
+ "result": {
+  "item": "minecraft:paper",
+  "count": 2,
+  "nbt": "{bz:\"gasolina\",CustomModelData:8981,display:{Name:'{\"text\": \"Gasolina\", \"color\": \"red\", \"italic\": false}',Lore:['{\"text\": \"Para la Cooking Table\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

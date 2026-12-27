@@ -1,0 +1,17 @@
+[
+ {
+  "function": "minecraft:set_nbt",
+  "tag": "{bz_mix:1}"
+ },
+ {
+  "function": "minecraft:set_lore",
+  "lore": [
+   {
+    "text": "Variedad Chispa (+2 esmeraldas)",
+    "color": "light_purple",
+    "italic": false
+   }
+  ],
+  "replace": false
+ }
+]

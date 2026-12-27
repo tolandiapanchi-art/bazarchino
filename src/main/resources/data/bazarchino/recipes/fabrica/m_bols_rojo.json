@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cuero\"}"
+  },
+  {
+   "item": "minecraft:red_dye"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"m_bols_rojo\",CustomModelData:20110,display:{Name:'{\"text\": \"Bolso Rojo\", \"color\": \"#D22D32\", \"italic\": false}',Lore:['{\"text\": \"Imitación de primera\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

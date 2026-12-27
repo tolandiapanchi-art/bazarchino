@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_masa\"}"
+  },
+  {
+   "item": "minecraft:cocoa_beans"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"f_taiyaki\",CustomModelData:20135,bz_food:{n:7,s:8.4f,always:0b,secs:1.6f,fx:[{id:\"minecraft:luck\",d:600,a:0,p:1.0f}]},display:{Name:'{\"text\": \"Taiyaki\", \"color\": \"#D7913C\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

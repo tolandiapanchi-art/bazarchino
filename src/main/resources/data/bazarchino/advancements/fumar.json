@@ -1,0 +1,15 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "nbt": "{bz:\"cigar\"}"
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "bazarchino:fumar"
+ }
+}

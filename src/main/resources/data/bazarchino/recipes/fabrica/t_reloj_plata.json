@@ -1,0 +1,28 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cristal\"}"
+  },
+  {
+   "item": "create:cogwheel"
+  },
+  {
+   "item": "create:iron_sheet"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cuero\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"t_reloj_plata\",CustomModelData:20097,display:{Name:\"{\\\"text\\\": \\\"Reloj 'de Plata'\\\", \\\"color\\\": \\\"#D2D7E1\\\", \\\"italic\\\": false}\",Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"cristal\"}"
+  },
+  {
+   "item": "minecraft:gold_nugget"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"g_oro\",bz_ilegal:\"si\",CustomModelData:20051,display:{Name:'{\"text\": \"Cristal de Oro\", \"color\": \"#F5CD32\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

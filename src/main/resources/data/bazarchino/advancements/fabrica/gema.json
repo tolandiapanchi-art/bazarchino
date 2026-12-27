@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"g_lunar\",bz_ilegal:\"si\",CustomModelData:20055,display:{Name:'{\"text\": \"Cristal Lunar\", \"color\": \"#E1E1F0\", \"italic\": false}'}}"
+  },
+  "title": "Geólogo",
+  "description": "Un cristal lunar",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/root",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"g_lunar\"}"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"j_oso\",CustomModelData:20115,display:{Name:'{\"text\": \"Osito de Peluche\", \"color\": \"#AF784B\", \"italic\": false}',Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Ternura",
+  "description": "Un osito",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/tela",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"j_oso\"}"
+     }
+    ]
+   }
+  }
+ }
+}

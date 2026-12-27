@@ -1,0 +1,20 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"cogollo\"}"
+  },
+  {
+   "item": "minecraft:golden_carrot"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"v_dorada\",bz_ilegal:\"si\",CustomModelData:20037,display:{Name:'{\"text\": \"Cogollo Dorada\", \"color\": \"#F0C828\", \"italic\": false}'}}"
+  }
+ ]
+}

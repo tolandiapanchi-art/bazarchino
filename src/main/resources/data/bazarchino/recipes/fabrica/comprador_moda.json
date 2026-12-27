@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:emerald"
+  },
+  {
+   "item": "minecraft:white_wool"
+  },
+  {
+   "item": "minecraft:lead"
+  }
+ ],
+ "result": {
+  "item": "minecraft:villager_spawn_egg",
+  "count": 1,
+  "nbt": "{EntityTag:{id:\"minecraft:villager\",Tags:[\"bz_comprador\"],NoAI:1b,PersistenceRequired:1b,CustomName:'{\"text\": \"Doña Moda\", \"color\": \"red\"}',VillagerData:{profession:\"minecraft:librarian\",level:5,type:\"minecraft:plains\"},Xp:250,Offers:{Recipes:[{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_zapa_rojo\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_zapa_azul\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_zapa_verde\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_zapa_negro\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_zapa_amarillo\"}},sell:{id:\"minecraft:emerald\",Count:6b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_cami_rojo\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_cami_azul\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_cami_verde\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_cami_negro\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_cami_amarillo\"}},sell:{id:\"minecraft:emerald\",Count:3b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_bols_rojo\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_bols_azul\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_bols_verde\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_bols_negro\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b},{buy:{id:\"minecraft:paper\",Count:1b,tag:{bz:\"m_bols_amarillo\"}},sell:{id:\"minecraft:emerald\",Count:5b},maxUses:999999,rewardExp:0b}]}},display:{Name:'{\"text\": \"Doña Moda\", \"color\": \"red\", \"italic\": false}',Lore:['{\"text\": \"Colócalo: compra tu mercancía\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

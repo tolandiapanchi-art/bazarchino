@@ -1,0 +1,20 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_calabaza\",bz_ilegal:\"si\"}"
+  },
+  {
+   "item": "minecraft:bamboo"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vc_calabaza\",bz_ilegal:\"si\",CustomModelData:20023,display:{Name:'{\"text\": \"Cigar Calabaza\", \"color\": \"#EB7814\", \"italic\": false}'}}"
+  }
+ ]
+}

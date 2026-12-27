@@ -1,1 +1,0 @@
-give @s villager_spawn_egg[item_name="{\"text\": \"Mesa de Cigar\", \"color\": \"gold\"}",lore=["{\"text\": \"Colócala y haz clic derecho\", \"color\": \"gray\", \"italic\": false}"],custom_data={"bz":"mesa_cigar"},custom_model_data=8954,entity_data={"id":"minecraft:villager","Tags":["bz_tabla_new","bz_t_cigar"]}]

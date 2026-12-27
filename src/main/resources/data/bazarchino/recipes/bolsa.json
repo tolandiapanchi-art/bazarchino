@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "P P",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
+  }
+ },
+ "result": {
+  "item": "minecraft:disc_fragment_5",
+  "count": 2,
+  "nbt": "{bz:\"bolsa\",CustomModelData:8961,display:{Name:'{\"text\": \"Bolsa Vacía\", \"color\": \"white\", \"italic\": false}',Lore:['{\"text\": \"Júntala con tierra\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

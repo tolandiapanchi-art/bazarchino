@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"c_tech\",CustomModelData:20141,display:{Name:'{\"text\": \"Caja de Electrónica\", \"color\": \"#3C78DC\", \"italic\": false}',Lore:['{\"text\": \"Pedido listo para el Importador\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Exportador",
+  "description": "Monta una caja de electrónica",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/reloj",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"c_tech\"}"
+     }
+    ]
+   }
+  }
+ }
+}

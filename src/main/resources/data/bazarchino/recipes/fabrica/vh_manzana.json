@@ -1,0 +1,33 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_manzana\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_manzana\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_manzana\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"v_manzana\",bz_ilegal:\"si\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"vh_manzana\",bz_ilegal:\"si\",CustomModelData:20016,display:{Name:'{\"text\": \"Hachís Manzana\", \"color\": \"#4D7921\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

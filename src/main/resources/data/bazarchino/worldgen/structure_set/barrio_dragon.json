@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "bazarchino:barrio_dragon",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 120,
+  "separation": 48,
+  "salt": 77310544,
+  "exclusion_zone": {
+   "other_set": "bazarchino:ciudad",
+   "chunk_count": 8
+  }
+ }
+}

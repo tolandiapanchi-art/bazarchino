@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_chip\",CustomModelData:20077,display:{Name:'{\"text\": \"Chip Genérico\", \"color\": \"#46C86E\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Silicon Bazar",
+  "description": "Monta un chip",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/root",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"p_chip\"}"
+     }
+    ]
+   }
+  }
+ }
+}

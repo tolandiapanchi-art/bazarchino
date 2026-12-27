@@ -1,0 +1,39 @@
+{
+ "type": "create:mechanical_crafting",
+ "pattern": [
+  "KKK",
+  "ABC",
+  "KKD"
+ ],
+ "key": {
+  "K": {
+   "item": "create:cardboard"
+  },
+  "A": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"t_auri\"}"
+  },
+  "B": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"t_calc\"}"
+  },
+  "C": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"t_reloj_oro\"}"
+  },
+  "D": {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"t_linterna\"}"
+  }
+ },
+ "result": {
+  "item": "minecraft:paper",
+  "count": 1,
+  "nbt": "{bz:\"c_tech\",CustomModelData:20141,display:{Name:'{\"text\": \"Caja de Electrónica\", \"color\": \"#3C78DC\", \"italic\": false}',Lore:['{\"text\": \"Pedido listo para el Importador\", \"color\": \"gray\", \"italic\": false}']}}"
+ },
+ "acceptMirrored": false
+}

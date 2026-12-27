@@ -3,10 +3,14 @@
  "block.bazarchino.deal_traveler_tube": "Deal Traveler Tube",
  "block.bazarchino.deal_funnel": "Deal Funnel",
  "block.bazarchino.deal_receptor": "Deal Receptor",
- "block.bazarchino.stash": "Stash",
+ "block.bazarchino.stash": "Alberto Chicote Stash",
  "itemGroup.bazarchino": "Bazar Chino",
  "bazarchino.filter": "This receptor will only trade for: %s",
  "bazarchino.cleared": "Filter cleared and goods returned",
  "bazarchino.collected": "Collected %s items",
- "bazarchino.jei.trades": "Bazaar Trades"
+ "bazarchino.jei.trades": "Bazaar Trades",
+ "block.bazarchino.mesa_cigar": "Mesa de Cigar",
+ "block.bazarchino.mesa_baggie": "Mesa de Baggies",
+ "block.bazarchino.cooking_table": "Cooking Table",
+ "item.bazarchino.baldi_gay": "Baldi gay"
 }

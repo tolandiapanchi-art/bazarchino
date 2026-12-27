@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"galleta\",bz_food:{n:2,s:1.0f,always:1b,secs:1.6f,fx:[]},CustomModelData:8813,display:{Name:'{\"text\": \"Galleta de la suerte\", \"color\": \"gold\", \"italic\": false}',Lore:['{\"text\": \"Cómetela y lee el papelito\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Qué pondrá",
+  "description": "Consigue una galleta de la suerte",
+  "frame": "task"
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"galleta\"}"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "bazarchino:logros/root"
+}

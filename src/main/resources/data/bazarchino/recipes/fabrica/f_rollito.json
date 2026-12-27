@@ -1,0 +1,21 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_masa\"}"
+  },
+  {
+   "item": "minecraft:carrot"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"f_rollito\",CustomModelData:20133,bz_food:{n:7,s:8.4f,always:0b,secs:1.6f,fx:[]},display:{Name:'{\"text\": \"Rollito de Primavera\", \"color\": \"#E1A546\", \"italic\": false}'}}"
+  }
+ ],
+ "heatRequirement": "heated"
+}

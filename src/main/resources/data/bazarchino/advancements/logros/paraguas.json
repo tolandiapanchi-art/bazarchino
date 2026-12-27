@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"paraguas\",bz_max:1,CustomModelData:8816,display:{Name:'{\"text\": \"Paraguas de 1 esmeralda\", \"color\": \"gold\", \"italic\": false}',Lore:['{\"text\": \"En la mano caes despacio\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Por si llueve",
+  "description": "Consigue un paraguas",
+  "frame": "task"
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"paraguas\"}"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "bazarchino:logros/root"
+}

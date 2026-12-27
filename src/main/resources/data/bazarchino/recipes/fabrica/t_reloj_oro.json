@@ -1,0 +1,28 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cristal\"}"
+  },
+  {
+   "item": "create:cogwheel"
+  },
+  {
+   "item": "create:golden_sheet"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_cuero\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"t_reloj_oro\",CustomModelData:20096,display:{Name:\"{\\\"text\\\": \\\"Reloj 'de Oro'\\\", \\\"color\\\": \\\"#F5CD32\\\", \\\"italic\\\": false}\",Lore:['{\"text\": \"Made in Bazar\", \"color\": \"gray\", \"italic\": false}']}}"
+  }
+ ]
+}

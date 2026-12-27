@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"m_zapa_rojo\",CustomModelData:20100,display:{Name:'{\"text\": \"Zapatillas Rojo\", \"color\": \"#D22D32\", \"italic\": false}',Lore:['{\"text\": \"Imitación de primera\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "Pasarela",
+  "description": "Unas zapatillas rojas",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/tela",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"m_zapa_rojo\"}"
+     }
+    ]
+   }
+  }
+ }
+}

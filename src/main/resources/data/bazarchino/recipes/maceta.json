@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:flower_pot"
+  },
+  {
+   "item": "minecraft:black_dye"
+  }
+ ],
+ "result": {
+  "item": "minecraft:bat_spawn_egg",
+  "count": 1,
+  "nbt": "{bz:\"maceta\",CustomModelData:8965,EntityTag:{id:\"minecraft:marker\",Tags:[\"bz_pot_new\"]},display:{Name:'{\"text\": \"Maceta\", \"color\": \"dark_gray\", \"italic\": false}',Lore:['{\"text\": \"Colócala en el suelo\", \"color\": \"gray\", \"italic\": false}']}}"
+ }
+}

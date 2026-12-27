@@ -1,0 +1,69 @@
+{
+ "function": "bazarchino:set_pages",
+ "pages": [
+  {
+   "text": "",
+   "extra": [
+    {
+     "text": "    Chef Berto\n\n",
+     "color": "dark_blue",
+     "bold": true
+    },
+    {
+     "text": "10 de hierro por semilla.\n\n",
+     "color": "black"
+    },
+    {
+     "text": "▶ Pedir semilla\n\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 51"
+     }
+    },
+    {
+     "text": "▶ Pagar deuda\n\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 52"
+     }
+    },
+    {
+     "text": "▶ Ver deuda\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 53"
+     }
+    },
+    {
+     "text": "\n\nCoca Seeds: 10 diamantes, pagas después.\n\n",
+     "color": "black"
+    },
+    {
+     "text": "▶ Pedir Coca Seeds\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 54"
+     }
+    },
+    {
+     "text": "▶ Pagar coca\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 55"
+     }
+    }
+   ]
+  }
+ ],
+ "mode": "append"
+}

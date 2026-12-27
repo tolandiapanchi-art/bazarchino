@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"f_ramen\",CustomModelData:20125,bz_food:{n:10,s:12.0f,always:0b,secs:1.6f,fx:[{id:\"minecraft:regeneration\",d:600,a:0,p:1.0f}]},display:{Name:'{\"text\": \"Ramen\", \"color\": \"#C83C32\", \"italic\": false}'}}"
+  },
+  "title": "Itadakimasu",
+  "description": "Cocina un ramen",
+  "frame": "task"
+ },
+ "parent": "bazarchino:fabrica/masa",
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"f_ramen\"}"
+     }
+    ]
+   }
+  }
+ }
+}

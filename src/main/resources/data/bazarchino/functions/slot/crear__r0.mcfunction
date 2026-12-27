@@ -1,0 +1,2 @@
+summon minecraft:item ~ ~1 ~ {Item:{id:"minecraft:villager_spawn_egg",Count:1b,tag:{bz:"tragaperras",CustomModelData:9470,EntityTag:{id:"minecraft:villager",Tags:["bz_slot_new"],NoAI:1,Silent:1},display:{Name:'{"text": "Tragaperras", "color": "gold", "italic": false}',Lore:['{"text": "Clic con una esmeralda para jugar. Agachado y golpe para recogerla", "color": "gray", "italic": false}']}}}}
+scoreboard players set #slot_crear bz_ret 1

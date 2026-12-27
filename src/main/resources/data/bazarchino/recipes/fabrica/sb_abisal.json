@@ -1,0 +1,22 @@
+{
+ "type": "create:deploying",
+ "ingredients": [
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"s_abisal\",bz_ilegal:\"si\"}"
+  },
+  {
+   "type": "forge:partial_nbt",
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"baggie\"}"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:paper",
+   "count": 1,
+   "nbt": "{bz:\"sb_abisal\",bz_ilegal:\"si\",CustomModelData:20064,display:{Name:'{\"text\": \"Seta Abisal Baggie\", \"color\": \"#1E7896\", \"italic\": false}'}}"
+  }
+ ]
+}

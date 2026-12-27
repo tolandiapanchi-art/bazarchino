@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:paper",
+   "nbt": "{bz:\"p_granza\",CustomModelData:20069,display:{Name:'{\"text\": \"Granza de Plástico\", \"color\": \"#C8D7E1\", \"italic\": false}',Lore:['{\"text\": \"Pieza de fábrica\", \"color\": \"gray\", \"italic\": false}']}}"
+  },
+  "title": "La Fábrica",
+  "description": "Muele tu primer plástico",
+  "frame": "task",
+  "background": "minecraft:textures/block/bricks.png"
+ },
+ "criteria": {
+  "c0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper"
+      ],
+      "nbt": "{bz:\"p_granza\"}"
+     }
+    ]
+   }
+  }
+ }
+}

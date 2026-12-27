@@ -1,0 +1,70 @@
+{
+ "function": "bazarchino:set_pages",
+ "pages": [
+  {
+   "text": "",
+   "extra": [
+    {
+     "text": "",
+     "font": "bazarchino:movil",
+     "color": "white"
+    },
+    {
+     "text": "    Lola\n\n\n",
+     "color": "dark_blue",
+     "bold": true
+    },
+    {
+     "text": "Lola: ¡Gracias! Un placer.\n\nOfrecer:\n",
+     "color": "black"
+    },
+    {
+     "text": "▶ Cigar\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 31"
+     }
+    },
+    {
+     "text": "▶ Envuelto\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 33"
+     }
+    },
+    {
+     "text": "▶ Cocaine\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 34"
+     }
+    },
+    {
+     "text": "▶ Cristal\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 35"
+     }
+    },
+    {
+     "text": "▶ Seta\n",
+     "color": "dark_green",
+     "bold": true,
+     "clickEvent": {
+      "action": "run_command",
+      "value": "/trigger bz_wa set 36"
+     }
+    }
+   ]
+  }
+ ],
+ "mode": "append"
+}
