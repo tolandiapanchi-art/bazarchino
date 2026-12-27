@@ -8,10 +8,10 @@ base { archivesName = 'bazarchino-forge-1.20.1' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 repositories {
-    maven { url = 'https://maven.createmod.net' }
-    maven { url = 'https://maven.ithundxr.dev/mirror' }
-    maven { url = 'https://maven.blamejared.com' }
     mavenCentral()
+    maven { url = 'https://maven.createmod.net'; content { includeGroupByRegex 'com\\.simibubi.*'; includeGroupByRegex 'net\\.createmod.*'; includeGroupByRegex 'dev\\.engine-room.*' } }
+    maven { url = 'https://maven.ithundxr.dev/mirror'; content { includeGroup 'com.tterrag.registrate' } }
+    maven { url = 'https://maven.blamejared.com'; content { includeGroup 'mezz.jei' } }
 }
 
 legacyForge {
