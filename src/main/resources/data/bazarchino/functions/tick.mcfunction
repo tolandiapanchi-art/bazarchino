@@ -129,7 +129,7 @@ execute as @e[type=minecraft:villager,tag=chino,tag=bz_v6,tag=!bz_v8] run functi
 execute as @e[type=minecraft:wandering_trader,tag=chino,tag=bz_v6,tag=!bz_v8] run function bazarchino:ofertas_coca
 execute as @e[type=minecraft:villager,tag=chino,tag=bz_v8,tag=!bz_v9] run function bazarchino:ofertas_extra
 execute as @e[type=minecraft:wandering_trader,tag=chino,tag=bz_v8,tag=!bz_v9] run function bazarchino:ofertas_extra
-execute as @e[type=minecraft:horse,tag=bz_veh,tag=!bz_peq] run attribute @s minecraft:generic.scale base set 0.6
+# 1.20.1 no permite cambiar el tamaño: execute as @e[type=minecraft:horse,tag=bz_veh,tag=!bz_peq] run attribute @s minecraft:generic.scale base set 0.6
 tag @e[type=minecraft:horse,tag=bz_veh] add bz_peq
 function bazarchino:van/tick
 function bazarchino:robot/tick

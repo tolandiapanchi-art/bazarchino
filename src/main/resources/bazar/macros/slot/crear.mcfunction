@@ -10,7 +10,7 @@ execute if score #slot_crear bz_ret matches 0 run summon minecraft:item_display 
 execute if score #slot_crear bz_ret matches 0 run scoreboard players set @e[type=minecraft:item_display,distance=..0.1,limit=1,tag=bz_slot_r1] bz_fr 9420
 execute if score #slot_crear bz_ret matches 0 run scoreboard players set @e[type=minecraft:item_display,distance=..0.1,limit=1,tag=bz_slot_r2] bz_fr 9440
 execute if score #slot_crear bz_ret matches 0 run scoreboard players set @e[type=minecraft:item_display,distance=..0.1,limit=1,tag=bz_slot_r3] bz_fr 9460
-execute if score #slot_crear bz_ret matches 0 run $execute as @e[tag=bz_slot_n,distance=..0.1] run tp @s ~ ~ ~ $(y) 0
+$execute if score #slot_crear bz_ret matches 0 as @e[tag=bz_slot_n,distance=..0.1] run tp @s ~ ~ ~ $(y) 0
 execute if score #slot_crear bz_ret matches 0 run tag @e[tag=bz_slot_n] remove bz_slot_n
 execute if score #slot_crear bz_ret matches 0 run fill ~ ~ ~ ~ ~1 ~ minecraft:barrier replace minecraft:air
 execute if score #slot_crear bz_ret matches 0 run playsound minecraft:block.anvil.use block @a ~ ~1 ~ 0.6 1.4

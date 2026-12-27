@@ -2,7 +2,7 @@
  "values": [
   "minecraft:air",
   "minecraft:cave_air",
-  "minecraft:short_grass",
+  "minecraft:grass",
   "minecraft:tall_grass",
   "minecraft:water",
   "#minecraft:flowers"

@@ -1,27 +1,27 @@
-execute if items block ~ ~ ~ container.0 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:0}
-execute if items block ~ ~ ~ container.1 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:1}
-execute if items block ~ ~ ~ container.2 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:2}
-execute if items block ~ ~ ~ container.3 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:3}
-execute if items block ~ ~ ~ container.4 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:4}
-execute if items block ~ ~ ~ container.5 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:5}
-execute if items block ~ ~ ~ container.6 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:6}
-execute if items block ~ ~ ~ container.7 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:7}
-execute if items block ~ ~ ~ container.8 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:8}
-execute if items block ~ ~ ~ container.9 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:9}
-execute if items block ~ ~ ~ container.10 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:10}
-execute if items block ~ ~ ~ container.11 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:11}
-execute if items block ~ ~ ~ container.12 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:12}
-execute if items block ~ ~ ~ container.13 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:13}
-execute if items block ~ ~ ~ container.14 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:14}
-execute if items block ~ ~ ~ container.15 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:15}
-execute if items block ~ ~ ~ container.16 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:16}
-execute if items block ~ ~ ~ container.17 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:17}
-execute if items block ~ ~ ~ container.18 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:18}
-execute if items block ~ ~ ~ container.19 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:19}
-execute if items block ~ ~ ~ container.20 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:20}
-execute if items block ~ ~ ~ container.21 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:21}
-execute if items block ~ ~ ~ container.22 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:22}
-execute if items block ~ ~ ~ container.23 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:23}
-execute if items block ~ ~ ~ container.24 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:24}
-execute if items block ~ ~ ~ container.25 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:25}
-execute if items block ~ ~ ~ container.26 minecraft:paper{bz:"cigar"} run bzm bazarchino:mendigo/slot {s:26}
+execute if data block ~ ~ ~ Items[{Slot:0b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:0}
+execute if data block ~ ~ ~ Items[{Slot:1b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:1}
+execute if data block ~ ~ ~ Items[{Slot:2b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:2}
+execute if data block ~ ~ ~ Items[{Slot:3b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:3}
+execute if data block ~ ~ ~ Items[{Slot:4b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:4}
+execute if data block ~ ~ ~ Items[{Slot:5b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:5}
+execute if data block ~ ~ ~ Items[{Slot:6b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:6}
+execute if data block ~ ~ ~ Items[{Slot:7b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:7}
+execute if data block ~ ~ ~ Items[{Slot:8b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:8}
+execute if data block ~ ~ ~ Items[{Slot:9b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:9}
+execute if data block ~ ~ ~ Items[{Slot:10b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:10}
+execute if data block ~ ~ ~ Items[{Slot:11b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:11}
+execute if data block ~ ~ ~ Items[{Slot:12b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:12}
+execute if data block ~ ~ ~ Items[{Slot:13b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:13}
+execute if data block ~ ~ ~ Items[{Slot:14b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:14}
+execute if data block ~ ~ ~ Items[{Slot:15b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:15}
+execute if data block ~ ~ ~ Items[{Slot:16b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:16}
+execute if data block ~ ~ ~ Items[{Slot:17b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:17}
+execute if data block ~ ~ ~ Items[{Slot:18b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:18}
+execute if data block ~ ~ ~ Items[{Slot:19b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:19}
+execute if data block ~ ~ ~ Items[{Slot:20b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:20}
+execute if data block ~ ~ ~ Items[{Slot:21b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:21}
+execute if data block ~ ~ ~ Items[{Slot:22b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:22}
+execute if data block ~ ~ ~ Items[{Slot:23b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:23}
+execute if data block ~ ~ ~ Items[{Slot:24b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:24}
+execute if data block ~ ~ ~ Items[{Slot:25b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:25}
+execute if data block ~ ~ ~ Items[{Slot:26b,id:"minecraft:paper",tag:{bz:"cigar"}}] run bzm bazarchino:mendigo/slot {s:26}

@@ -21,5 +21,6 @@ movil/devolver
 npc/vestir
 poner_vida
 quitar
+slot/crear
 sumar
 wa/pedir

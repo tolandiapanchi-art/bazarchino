@@ -75,7 +75,7 @@ public class BazarTests {
       var dispatcher = server.getCommands().getDispatcher();
       try {
          dispatcher.execute("random value 1..5", source);
-         dispatcher.execute("scoreboard objectives add bz_t dummy", source);
+         dispatcher.execute("scoreboard objectives add bz_prueba dummy", source);
          for (String f : BazarMod.lines("macros.txt")) {
             var in = BazarMod.class.getResourceAsStream("/bazar/macros/" + f + ".mcfunction");
             String body = new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8);

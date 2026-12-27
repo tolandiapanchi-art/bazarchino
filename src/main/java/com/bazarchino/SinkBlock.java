@@ -1,5 +1,7 @@
 package com.bazarchino;
 
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
@@ -64,6 +66,11 @@ public class SinkBlock extends Block implements EntityBlock {
          } else {
             int got = be.give(player, be.output);
             player.displayClientMessage(Component.translatable("bazarchino.collected", new Object[]{got}), true);
+            if (this.stash && player instanceof ServerPlayer server) {
+               // en 1.21 lo hacía el disparador default_block_use, que 1.20.1 no tiene
+               var advancement = server.server.getAdvancements().getAdvancement(new ResourceLocation("bazarchino", "chicote"));
+               if (advancement != null) server.getAdvancements().award(advancement, "a");
+            }
          }
       }
 
